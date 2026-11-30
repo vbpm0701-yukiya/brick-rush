@@ -1,3 +1,6 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
 <title>Leonida 攻略ノート</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -42,7 +45,7 @@ main{padding-block:24px 64px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;display:grid;gap:8px;align-content:start}
 .card p{font-size:15px}
-.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip);color:var(--muted);white-space:nowrap}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip);color:var(--muted);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .tag.hi{background:color-mix(in srgb,var(--sun) 16%,transparent);color:var(--sun)}
 .tag.ok{background:color-mix(in srgb,var(--sea) 16%,transparent);color:var(--sea)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
@@ -76,7 +79,7 @@ th{font-size:13px;color:var(--muted)}
 .empty{color:var(--muted);padding:30px 0}
 mark{background:color-mix(in srgb,var(--pink) 35%,transparent);color:inherit;border-radius:3px}
 footer{color:var(--muted);font-size:13px;padding-block:20px 40px;border-top:1px solid var(--rule)}
-@media(max-width:600px){.top{grid-template-columns:1fr}.search input{width:100%}.search{width:100%}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--muted);font-size:12.5px;flex:none}}
+@media(max-width:600px){.top{grid-template-columns:1fr}.search input{width:100%}.search{width:100%}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--muted);font-size:12.5px;flex:none}.stack td.long{display:block}.stack td.long::before{display:block}}
 @media(prefers-reduced-motion:no-preference){.road-fill{transition:stroke-dashoffset .6s ease}}
 </style>
 
@@ -134,10 +137,10 @@ function drawMap(){
   const W = svg.clientWidth, H = svg.clientHeight;
   if(!W) return;
   const n = Math.max(chapters.length, 1);
-  const y0 = H*0.62, left = Math.max(W*0.05,16)+10, right = W - Math.max(W*0.05,16) - 10;
+  const y0 = H*0.48, left = Math.max(W*0.05,16)+10, right = W - Math.max(W*0.05,16) - 10;
   const pts = Array.from({length:n}, (_, i) => {
     const x = left + (right-left) * (n === 1 ? .5 : i/(n-1));
-    const y = y0 + Math.sin(i*1.3)*H*0.08;
+    const y = y0 + Math.sin(i*1.3)*H*0.06;
     return [x, y];
   });
   let path = `M${left-40},${y0+20} `;
@@ -166,9 +169,10 @@ function drawMap(){
     const full = ms.length && f === ms.length;
     const label = narrow ? `${c.no}` : `${c.no}. ${c.title_ja || c.title_en || ''}`;
     const ly = i % 2 ? y + 34 : y - 22;
+    const anc = n > 1 && i === 0 ? 'start' : n > 1 && i === n-1 ? 'end' : 'middle'; const tx = anc === 'start' ? x - 14 : anc === 'end' ? x + 14 : x;
     return `<g style="cursor:pointer" data-chap="${esc(c.no)}"><circle cx="${x}" cy="${y}" r="13" fill="${full ? '#ff5a3c' : '#fff'}" stroke="#0d2a33" stroke-width="4"/>`+
-      `<text x="${x}" y="${ly}" text-anchor="middle" fill="#fff" font-size="${narrow?15:14}" font-weight="700">${esc(label)}</text>`+
-      (narrow ? '' : `<text x="${x}" y="${ly + (i%2?18:-17)}" text-anchor="middle" fill="#ffe3c2" font-size="13">${f}/${ms.length}</text>`)+`</g>`;
+      `<text x="${tx}" y="${ly}" text-anchor="${anc}" fill="#fff" font-size="${narrow?15:14}" font-weight="700">${esc(label)}</text>`+
+      (narrow ? '' : `<text x="${tx}" y="${ly + (i%2?18:-17)}" text-anchor="${anc}" fill="#ffe3c2" font-size="13">${f}/${ms.length}</text>`)+`</g>`;
   }).join('');
   svg.innerHTML = sky + sun + sea + palms +
     `<path d="${path}" stroke="#0d2a33" stroke-width="16" fill="none" stroke-linecap="round"/>`+
@@ -189,7 +193,7 @@ const srcList = arr => (arr||[]).length ? `<details style="margin-top:20px"><sum
 const V = {
 story(){
   const M = D.missions || {};
-  let h = `<p class="lead">チェックを入れると上の地図の道が進みます。ミッション名は英語版の表記です。${M.notes_ja ? esc(M.notes_ja) : ''}</p>`;
+  let h = `<p class="lead">チェックを入れると上の地図の道が進みます。ミッション名は英語版の表記です。地図の章をタップするとその章へ移動します。</p>${M.notes_ja ? `<details class="note"><summary>情報源による食い違いについて</summary>${esc(M.notes_ja)}</details>` : ''}`;
   h += `<div class="tags" style="margin-bottom:18px"><button class="btn" id="exp">チェック状況を保存用にコピー</button><button class="btn" id="rst">チェックをすべて外す</button><span class="hold" id="msg"></span></div>`;
   let any = false;
   chapters.forEach(c => {
@@ -223,7 +227,7 @@ money(){
   const ms = (T.money_methods||[]).filter(m => match(m.name_ja, m.how_ja, m.chapter_ja, m.payout_ja));
   const risk = r => r==='高'?'hi':r==='低'?'ok':'';
   let h = `<p class="lead">報酬は攻略サイトごとの目安で、サイト間で差があります。持ち歩ける現金には上限があるので、こまめに入金するのが基本です。</p>`;
-  h += ms.length ? `<div class="scroll"><table class="stack"><thead><tr><th>稼ぎ方</th><th>いつから</th><th>報酬目安</th><th>手配リスク</th><th>手順・コツ</th></tr></thead><tbody>${ms.map(m => `<tr><td data-l="稼ぎ方"><b>${hl(m.name_ja)}</b></td><td data-l="いつから">${hl(m.chapter_ja)}</td><td data-l="報酬目安">${hl(m.payout_ja)}</td><td data-l="手配リスク"><span class="tag ${risk(m.heat_risk)}">${esc(m.heat_risk||'—')}</span></td><td data-l="コツ" style="display:block">${hl(m.how_ja)}</td></tr>`).join('')}</tbody></table></div>` : `<p class="empty">一致する稼ぎ方はありません。</p>`;
+  h += ms.length ? `<div class="scroll"><table class="stack"><thead><tr><th>稼ぎ方</th><th>いつから</th><th>報酬目安</th><th>手配リスク</th><th>手順・コツ</th></tr></thead><tbody>${ms.map(m => `<tr><td data-l="稼ぎ方"><b>${hl(m.name_ja)}</b></td><td data-l="いつから">${hl(m.chapter_ja)}</td><td data-l="報酬目安">${hl(m.payout_ja)}</td><td data-l="手配リスク"><span class="tag ${risk(m.heat_risk)}">${esc(m.heat_risk||'—')}</span></td><td data-l="コツ" class="long">${hl(m.how_ja)}</td></tr>`).join('')}</tbody></table></div>` : `<p class="empty">一致する稼ぎ方はありません。</p>`;
   return h + srcList(T.sources);
 },
 cheats(){
@@ -231,7 +235,7 @@ cheats(){
   const cats = ['すべて', ...new Set((C.cheats||[]).map(c => c.category).filter(Boolean))];
   const arrow = {Up:'↑',Down:'↓',Left:'←',Right:'→'};
   const list = (C.cheats||[]).filter(c => (cheatCat==='すべて' || c.category===cheatCat) && match(c.name_en, c.name_ja, c.unlock_ja, c.note_ja));
-  let h = `<div class="note"><b>入力方法</b>  ${esc(C.how_to_enter_ja)}${(C.warnings_ja||[]).length ? '<br><b>注意</b>  '+C.warnings_ja.map(esc).join(' / ') : ''}${C.total_count_note_ja ? '<br>'+esc(C.total_count_note_ja) : ''}</div>`;
+  let h = `<div class="note"><b>入力方法</b>  ${esc(C.how_to_enter_ja)}${(C.warnings_ja||[]).length || C.total_count_note_ja ? `<details style="margin-top:6px"><summary><b>注意点と総数</b></summary><ul style="margin:4px 0 0;padding-left:1.2em">${(C.warnings_ja||[]).map(w => `<li>${esc(w)}</li>`).join('')}${C.total_count_note_ja ? `<li>${esc(C.total_count_note_ja)}</li>` : ''}</ul></details>` : ''}</div>`;
   h += `<div class="filters">${cats.map(c => `<button data-cat="${esc(c)}" aria-pressed="${c===cheatCat}">${esc(c)}</button>`).join('')}</div>`;
   h += list.length ? `<div class="grid">${list.map(c => `<div class="card"><div class="tags"><span class="tag">${esc(c.category)}</span>${c.confirmed===false?'<span class="tag hi">未確認</span>':'<span class="tag ok">確認済み</span>'}</div>
     <h3>${hl(c.name_ja)} <span class="hold">${hl(c.name_en)}</span></h3>
@@ -256,7 +260,7 @@ world(){
   const W = D.world || {};
   let h = '';
   const co = (W.collectibles||[]).filter(c => match(c.name_en, c.name_ja, c.how_ja, c.reward_ja));
-  if(co.length) h += `<section class="sec"><h2>収集アイテム</h2><div class="scroll"><table class="stack"><thead><tr><th>種類</th><th>数</th><th>報酬</th><th>探し方</th></tr></thead><tbody>${co.map(c => `<tr><td data-l="種類"><b>${hl(c.name_ja)}</b><br><span class="hold">${hl(c.name_en)}</span></td><td data-l="数" style="white-space:nowrap">${hl(c.count)}</td><td data-l="報酬">${hl(c.reward_ja)}</td><td data-l="探し方" style="display:block">${hl(c.how_ja)}</td></tr>`).join('')}</tbody></table></div></section>`;
+  if(co.length) h += `<section class="sec"><h2>収集アイテム</h2><div class="scroll"><table class="stack"><thead><tr><th>種類</th><th>数</th><th>報酬</th><th>探し方</th></tr></thead><tbody>${co.map(c => `<tr><td data-l="種類"><b>${hl(c.name_ja)}</b><br><span class="hold">${hl(c.name_en)}</span></td><td data-l="数" style="white-space:nowrap">${hl(c.count)}</td><td data-l="報酬">${hl(c.reward_ja)}</td><td data-l="探し方" class="long">${hl(c.how_ja)}</td></tr>`).join('')}</tbody></table></div></section>`;
   const ac = (W.activities||[]).filter(a => match(a.name_en, a.name_ja, a.tip_ja, a.unlock_ja, a.reward_ja));
   if(ac.length) h += `<section class="sec"><h2>アクティビティ・寄り道</h2><div class="grid">${ac.map(a => `<div class="card"><h3>${hl(a.name_ja)} <span class="hold">${hl(a.name_en)}</span></h3>${a.unlock_ja?`<p><b>解放</b>  ${hl(a.unlock_ja)}</p>`:''}${a.reward_ja?`<p><b>報酬</b>  ${hl(a.reward_ja)}</p>`:''}${a.tip_ja?`<p class="tip">${hl(a.tip_ja)}</p>`:''}</div>`).join('')}</div></section>`;
   const tr = W.trophies || {};
@@ -281,13 +285,15 @@ map(){
 social(){
   const S = D.social || {};
   const st = s => /修正/.test(s)?'hi':/有効/.test(s)?'ok':'';
+  const short = s => String(s||'').split(/[（(]/)[0].trim();
+  const det = s => { const m = String(s||'').match(/[（(](.*)[）)]\s*$/); return m ? `<p class="hold">${hl(m[1])}</p>` : '' };
   let h = `<p class="lead">X（旧Twitter）や Reddit でプレイヤーが共有している発見を、記事での裏付けとあわせてまとめています。「未確認」は報告ベースです。</p>`;
   const ct = (S.community_tips||[]).filter(t => match(t.title_ja, t.body_ja));
-  if(ct.length) h += `<section class="sec"><h2>プレイヤー発の小技</h2><div class="grid">${ct.map(t => `<div class="card"><div class="tags"><span class="tag">${esc(t.origin)}</span><span class="tag ${st(t.status_ja)}">${esc(t.status_ja)}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p></div>`).join('')}</div></section>`;
+  if(ct.length) h += `<section class="sec"><h2>プレイヤー発の小技</h2><div class="grid">${ct.map(t => `<div class="card"><div class="tags"><span class="tag">${esc(t.origin)}</span><span class="tag ${st(t.status_ja)}">${esc(short(t.status_ja))}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p>${det(t.status_ja)}</div>`).join('')}</div></section>`;
   const gl = (S.glitches||[]).filter(t => match(t.title_ja, t.body_ja));
-  if(gl.length) h += `<section class="sec"><h2>バグ・グリッチ（不具合を利用した技）</h2><div class="grid">${gl.map(t => `<div class="card"><div class="tags"><span class="tag ${st(t.status_ja)}">${esc(t.status_ja)}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p></div>`).join('')}</div></section>`;
+  if(gl.length) h += `<section class="sec"><h2>バグ・グリッチ（不具合を利用した技）</h2><div class="grid">${gl.map(t => `<div class="card"><div class="tags"><span class="tag ${st(t.status_ja)}">${esc(short(t.status_ja))}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p>${det(t.status_ja)}</div>`).join('')}</div></section>`;
   const pa = (S.patches||[]).filter(p => match(p.version, p.summary_ja));
-  if(pa.length) h += `<section class="sec"><h2>アップデート履歴</h2><div class="scroll"><table class="stack"><thead><tr><th>バージョン</th><th>日付</th><th>内容</th></tr></thead><tbody>${pa.map(p => `<tr><td data-l="バージョン" style="white-space:nowrap"><b>${hl(p.version)}</b></td><td data-l="日付" style="white-space:nowrap">${esc(p.date)}</td><td data-l="内容" style="display:block">${hl(p.summary_ja)}</td></tr>`).join('')}</tbody></table></div></section>`;
+  if(pa.length) h += `<section class="sec"><h2>アップデート履歴</h2><div class="scroll"><table class="stack"><thead><tr><th>バージョン</th><th>日付</th><th>内容</th></tr></thead><tbody>${pa.map(p => `<tr><td data-l="バージョン" style="white-space:nowrap"><b>${hl(p.version)}</b></td><td data-l="日付" style="white-space:nowrap">${esc(p.date)}</td><td data-l="内容" class="long">${hl(p.summary_ja)}</td></tr>`).join('')}</tbody></table></div></section>`;
   const nw = (S.news_ja||[]).filter(n => match(n.title_ja, n.body_ja));
   if(nw.length) h += `<section class="sec"><h2>ニュース</h2>${nw.map(n => `<div class="mis" style="grid-template-columns:auto minmax(0,1fr)"><span class="hold" style="white-space:nowrap">${esc(n.date)}</span><div><h3>${hl(n.title_ja)}</h3><p style="font-size:15px">${hl(n.body_ja)}</p></div></div>`).join('')}</section>`;
   return h + srcList(S.sources);

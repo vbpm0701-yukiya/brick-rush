@@ -1,0 +1,339 @@
+<title>Leonida 攻略ノート</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<style>
+/* VOICE everyday — a fan's field notebook for a long game
+   IDEA a Leonida road atlas: the story is a coastal highway, chapters are exits
+   PICTURE sunset coast scene with the chapter highway; filled road = your progress
+   COLOUR sand ground, ink, sea teal #0a8f8a, sunset coral #ff5a3c, flamingo #ff8fb1 accent
+   TYPE Big Shoulders Display 900 + Noto Sans JP
+   LAYOUT title + search over the route band; tabs; content list one column (two on wide) */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#0c1a22);--panel:light-dark(#ffffff,#12262f);--ink:light-dark(#18232a,#eef3f2);--muted:light-dark(#5b6870,#9fb3b6);--rule:light-dark(#e6dccb,#24414b);--sea:light-dark(#0a8f8a,#2cc9c0);--sun:light-dark(#e8452a,#ff6b4d);--pink:light-dark(#d9487a,#ff8fb1);--chip:light-dark(#f2eadc,#1a3540);--sky1:light-dark(#ffb36b,#2a1b3d);--sky2:light-dark(#ff7a5c,#5b2a4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.disp{font-family:"Big Shoulders Display","Noto Sans JP",sans-serif;font-weight:900;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 4px}
+h3{font-size:17px;margin:0;line-height:1.4}
+p{margin:0}
+a{color:var(--sea)}
+.top{padding-block:22px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:end}
+.top .sub{color:var(--muted);font-size:14px;margin-top:6px}
+.search{display:flex;gap:8px;align-items:center}
+.search input{font:16px "Noto Sans JP",sans-serif;padding:10px 14px;border:1.5px solid var(--rule);border-radius:999px;background:var(--panel);color:var(--ink);width:min(320px,100%)}
+.search input:focus{outline:2px solid var(--sea);border-color:transparent}
+.hero{position:relative;height:clamp(220px,30vw,320px);overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2))}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero svg text{paint-order:stroke;stroke:#0d2a33;stroke-width:4px;font-family:"Noto Sans JP",sans-serif}
+.prog{position:absolute;left:max(5vw,16px);bottom:14px;background:rgba(12,26,34,.78);color:#fff;border-radius:12px;padding:8px 14px;font-size:14px;display:flex;gap:14px;align-items:baseline}
+.prog b{font-family:"Big Shoulders Display",sans-serif;font-size:30px;line-height:1}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+.tabs button{flex:none;font:700 15px "Noto Sans JP",sans-serif;border:0;background:none;color:var(--muted);padding:9px 14px;border-radius:999px;cursor:pointer;min-height:42px}
+.tabs button:hover{color:var(--ink);background:var(--chip)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+main{padding-block:24px 64px}
+.lead{color:var(--muted);margin:0 0 18px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;display:grid;gap:8px;align-content:start}
+.card p{font-size:15px}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip);color:var(--muted);white-space:nowrap}
+.tag.hi{background:color-mix(in srgb,var(--sun) 16%,transparent);color:var(--sun)}
+.tag.ok{background:color-mix(in srgb,var(--sea) 16%,transparent);color:var(--sea)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.chap{margin-bottom:26px}
+.chap-h{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:6px;margin-bottom:6px}
+.chap-h .cnt{font-family:"Big Shoulders Display",sans-serif;font-size:22px;color:var(--sea);white-space:nowrap}
+.mis{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:12px 2px;border-bottom:1px solid var(--rule)}
+.mis input{width:22px;height:22px;margin:3px 0 0;accent-color:var(--sea);cursor:pointer}
+.mis .no{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;margin-right:6px}
+.mis.done h3{color:var(--muted);text-decoration:line-through}
+.mis .body{grid-column:2;font-size:15px;display:grid;gap:4px}
+.tip{color:var(--sea);font-size:14.5px}
+.tip::before{content:"コツ  ";font-weight:700}
+.spoil{border:1.5px dashed var(--pink);border-radius:14px;padding:16px;margin-top:10px}
+.btn{font:700 15px "Noto Sans JP",sans-serif;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:42px}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.code{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.code span{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-weight:900;font-size:16px}
+.code.unk{color:var(--muted);font-size:14px}
+.hold{font-size:13px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.filters button{font:600 14px "Noto Sans JP",sans-serif;border:1.5px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer;min-height:36px}
+.filters button[aria-pressed=true]{border-color:var(--sea);background:var(--sea);color:#fff}
+.note{background:color-mix(in srgb,var(--pink) 10%,var(--panel));border-left:4px solid var(--pink);padding:12px 16px;border-radius:8px;font-size:14.5px;margin-bottom:16px}
+.sec{margin-bottom:30px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--muted)}
+.src li{margin-bottom:4px;overflow-wrap:anywhere;font-size:14.5px}
+.empty{color:var(--muted);padding:30px 0}
+mark{background:color-mix(in srgb,var(--pink) 35%,transparent);color:inherit;border-radius:3px}
+footer{color:var(--muted);font-size:13px;padding-block:20px 40px;border-top:1px solid var(--rule)}
+@media(max-width:600px){.top{grid-template-columns:1fr}.search input{width:100%}.search{width:100%}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--muted);font-size:12.5px;flex:none}}
+@media(prefers-reduced-motion:no-preference){.road-fill{transition:stroke-dashoffset .6s ease}}
+</style>
+
+<header class="band"><div class="wrap top">
+  <div><h1>Leonida 攻略ノート</h1><p class="sub" id="sub">GTA6（グランド・セフト・オートVI）非公式まとめ・Web と X の情報を集約</p></div>
+  <label class="search"><input id="q" type="search" placeholder="ミッション・チート・技を検索" autocomplete="off"></label>
+</div></header>
+
+<div class="hero" aria-label="ストーリー進行マップ"><svg id="map"></svg>
+  <div class="prog"><b id="pct">0%</b><span id="pcttxt">ストーリー進行</span></div>
+</div>
+
+<nav class="band"><div class="wrap tabs" role="tablist" id="tabs"></div></nav>
+
+<main class="band"><div class="wrap" id="view"></div></main>
+
+<footer class="band"><div class="wrap">非公式のファンまとめです。Rockstar Games とは関係ありません。情報は各攻略サイト・X・Reddit の公開情報を要約したもので、発売直後のため誤りや変更があり得ます。チェック状況はこの端末のブラウザにだけ保存されます。<span id="upd"></span></div></footer>
+
+<script src="data.js"></script>
+<script>
+{
+const D = window.GTA6 || {};
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem('gta6:'+k); return v ? JSON.parse(v) : d }catch(e){ return d } },
+  set(k, v){ try{ localStorage.setItem('gta6:'+k, JSON.stringify(v)) }catch(e){} }
+};
+let done = store.get('done', {});
+let spoil = false;
+let cheatCat = 'すべて';
+let q = '';
+
+const TABS = [
+  ['story','ストーリー'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
+  ['world','収集・遊び'],['map','地域'],['social','X・コミュニティ'],['sources','出典']
+];
+const hashTab = () => { const h = location.hash.slice(1); return TABS.some(t => t[0] === h) ? h : 'story' };
+let tab = hashTab();
+
+const chapters = D.missions?.chapters || [];
+const allMissions = chapters.flatMap((c, ci) => (c.missions || []).map((m, mi) => ({...m, key: c.no + ':' + m.name, chap: c.no, idx: mi})));
+
+function hl(s){
+  s = esc(s);
+  if(!q) return s;
+  const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'), 'gi');
+  return s.replace(re, m => '<mark>'+m+'</mark>');
+}
+const match = (...xs) => !q || xs.join(' ').toLowerCase().includes(q.toLowerCase());
+
+/* ---------- hero map ---------- */
+const svg = $('#map');
+function drawMap(){
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if(!W) return;
+  const n = Math.max(chapters.length, 1);
+  const y0 = H*0.62, left = Math.max(W*0.05,16)+10, right = W - Math.max(W*0.05,16) - 10;
+  const pts = Array.from({length:n}, (_, i) => {
+    const x = left + (right-left) * (n === 1 ? .5 : i/(n-1));
+    const y = y0 + Math.sin(i*1.3)*H*0.08;
+    return [x, y];
+  });
+  let path = `M${left-40},${y0+20} `;
+  pts.forEach(([x,y], i) => { path += i === 0 ? `Q${(left-40+x)/2},${y-30} ${x},${y} ` : `T${x},${y} ` });
+  path += `T${right+60},${y0-10}`;
+  const total = allMissions.length || 1;
+  const fin = allMissions.filter(m => done[m.key]).length;
+  const frac = fin/total;
+  // palms
+  let s = 42, palms = '';
+  const rnd = () => (s = s*16807 % 2147483647) / 2147483647;
+  for(let i=0;i<Math.ceil(W/90);i++){
+    const x = rnd()*W, h = 40 + rnd()*60, b = H*0.86 + rnd()*H*0.1;
+    palms += `<g opacity=".9"><path d="M${x},${b} q${4},${-h/2} ${-2},${-h}" stroke="#0d2a33" stroke-width="4" fill="none"/>`+
+      [-60,-25,10,45,80].map(a => `<path d="M${x-2},${b-h} q${Math.cos(a*Math.PI/180)*18},${-12} ${Math.cos(a*Math.PI/180)*34},${Math.sin(a*Math.PI/180)*10+6}" stroke="#0d2a33" stroke-width="5" fill="none" stroke-linecap="round"/>`).join('')+`</g>`;
+  }
+  const sun = `<circle cx="${W*0.78}" cy="${H*0.36}" r="${Math.min(H*0.24,90)}" fill="#ffd36b"/>`+
+    [0,1,2,3].map(i => `<rect x="0" y="${H*0.36 + i*9 + 6}" width="${W}" height="${2+i}" fill="var(--sky2)"/>`).join('');
+  const sea = `<path d="M0,${H*0.5} C${W*0.3},${H*0.46} ${W*0.6},${H*0.54} ${W},${H*0.48} L${W},${H} L0,${H}Z" fill="#0a8f8a"/>`+
+    `<path d="M0,${H*0.7} C${W*0.35},${H*0.64} ${W*0.65},${H*0.76} ${W},${H*0.68} L${W},${H} L0,${H}Z" fill="#0b6f73"/>`;
+  const sky = [0,1,2].map(i => `<rect x="${W*0.08 + i*W*0.05}" y="${H*0.22 - i*12}" width="${W*0.03}" height="${H*0.3 + i*12}" fill="#0d2a33" opacity=".35"/>`).join('');
+  const narrow = W < 560;
+  const stops = pts.map(([x,y], i) => {
+    const c = chapters[i]; const ms = c.missions || [];
+    const f = ms.filter(m => done[c.no+':'+m.name]).length;
+    const full = ms.length && f === ms.length;
+    const label = narrow ? `${c.no}` : `${c.no}. ${c.title_ja || c.title_en || ''}`;
+    const ly = i % 2 ? y + 34 : y - 22;
+    return `<g style="cursor:pointer" data-chap="${esc(c.no)}"><circle cx="${x}" cy="${y}" r="13" fill="${full ? '#ff5a3c' : '#fff'}" stroke="#0d2a33" stroke-width="4"/>`+
+      `<text x="${x}" y="${ly}" text-anchor="middle" fill="#fff" font-size="${narrow?15:14}" font-weight="700">${esc(label)}</text>`+
+      (narrow ? '' : `<text x="${x}" y="${ly + (i%2?18:-17)}" text-anchor="middle" fill="#ffe3c2" font-size="13">${f}/${ms.length}</text>`)+`</g>`;
+  }).join('');
+  svg.innerHTML = sky + sun + sea + palms +
+    `<path d="${path}" stroke="#0d2a33" stroke-width="16" fill="none" stroke-linecap="round"/>`+
+    `<path d="${path}" stroke="#f3e7d2" stroke-width="3" stroke-dasharray="10 12" fill="none"/>`+
+    `<path class="road-fill" d="${path}" pathLength="1" stroke="#ff5a3c" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="1 1" stroke-dashoffset="${1-frac}"/>`+
+    stops;
+  $('#pct').textContent = Math.round(frac*100) + '%';
+  $('#pcttxt').textContent = `ストーリー進行  ${fin} / ${allMissions.length} ミッション`;
+  svg.querySelectorAll('[data-chap]').forEach(g => g.onclick = () => {
+    go('story'); setTimeout(() => document.getElementById('ch-'+g.dataset.chap)?.scrollIntoView({behavior:'smooth'}), 30);
+  });
+}
+const ro = new ResizeObserver(drawMap); ro.observe(svg);
+
+/* ---------- views ---------- */
+const srcList = arr => (arr||[]).length ? `<details style="margin-top:20px"><summary class="hold">このページの出典（${arr.length}件）</summary><ul class="src">${arr.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join('')}</ul></details>` : '';
+
+const V = {
+story(){
+  const M = D.missions || {};
+  let h = `<p class="lead">チェックを入れると上の地図の道が進みます。ミッション名は英語版の表記です。${M.notes_ja ? esc(M.notes_ja) : ''}</p>`;
+  h += `<div class="tags" style="margin-bottom:18px"><button class="btn" id="exp">チェック状況を保存用にコピー</button><button class="btn" id="rst">チェックをすべて外す</button><span class="hold" id="msg"></span></div>`;
+  let any = false;
+  chapters.forEach(c => {
+    const ms = (c.missions||[]).map((m, i) => ({...m, i})).filter(m => match(m.name, m.summary_ja, m.tip_ja, m.character));
+    if(!ms.length) return; any = true;
+    const f = (c.missions||[]).filter(m => done[c.no+':'+m.name]).length;
+    h += `<section class="chap" id="ch-${esc(c.no)}"><div class="chap-h"><h2>Chapter ${esc(c.no)}  ${hl(c.title_ja || c.title_en)}</h2><span class="cnt">${f} / ${(c.missions||[]).length}</span></div>`;
+    h += ms.map(m => { const k = c.no+':'+m.name; const id = 'm-'+c.no+'-'+m.i;
+      return `<div class="mis ${done[k]?'done':''}"><input type="checkbox" id="${id}" data-k="${esc(k)}" ${done[k]?'checked':''}>
+      <label for="${id}"><h3><span class="no">${m.i+1}</span>${hl(m.name)}</h3></label>
+      <div class="body">${m.character && m.character!=='不明' ? `<div class="tags"><span class="tag ${m.character==='Lucia'?'hi':m.character==='Jason'?'ok':''}">${esc(m.character)}</span></div>`:''}
+      ${m.summary_ja ? `<p>${hl(m.summary_ja)}</p>`:''}${m.tip_ja ? `<p class="tip">${hl(m.tip_ja)}</p>`:''}</div></div>` }).join('');
+    h += `</section>`;
+  });
+  if(!any) h += `<p class="empty">「${esc(q)}」に一致するミッションはありません。</p>`;
+  if(M.side_strands?.length){
+    const ss = M.side_strands.filter(s => match(s.name, s.start_ja, s.summary_ja));
+    if(ss.length) h += `<section class="sec"><h2>サイドミッション（寄り道の連続ミッション）</h2><div class="grid">${ss.map(s => `<div class="card"><h3>${hl(s.name)}</h3>${s.start_ja?`<span class="hold">開始: ${hl(s.start_ja)}</span>`:''}<p>${hl(s.summary_ja)}</p></div>`).join('')}</div></section>`;
+  }
+  if(M.missables_ja?.length) h += `<section class="sec"><h2>取り逃し注意</h2><div class="note"><ul style="margin:0;padding-left:1.2em">${M.missables_ja.map(x => `<li>${hl(x)}</li>`).join('')}</ul></div></section>`;
+  if(M.endings?.length){
+    h += `<section class="sec"><h2>エンディング（結末）</h2>`;
+    h += spoil ? `<div class="spoil">${M.endings.map(e => `<div style="margin-bottom:12px"><h3>${esc(e.name)}</h3><p class="hold">条件: ${esc(e.condition_ja)}</p><p>${esc(e.summary_ja)}</p></div>`).join('')}<button class="btn" id="spo">ネタバレを隠す</button></div>`
+      : `<div class="spoil"><p style="margin-bottom:10px">結末と分岐条件はネタバレのため隠しています（${M.endings.length}件）。</p><button class="btn" id="spo">ネタバレを表示</button></div>`;
+    h += `</section>`;
+  }
+  return h + srcList(M.sources);
+},
+money(){
+  const T = D.tips || {};
+  const ms = (T.money_methods||[]).filter(m => match(m.name_ja, m.how_ja, m.chapter_ja, m.payout_ja));
+  const risk = r => r==='高'?'hi':r==='低'?'ok':'';
+  let h = `<p class="lead">報酬は攻略サイトごとの目安で、サイト間で差があります。持ち歩ける現金には上限があるので、こまめに入金するのが基本です。</p>`;
+  h += ms.length ? `<div class="scroll"><table class="stack"><thead><tr><th>稼ぎ方</th><th>いつから</th><th>報酬目安</th><th>手配リスク</th><th>手順・コツ</th></tr></thead><tbody>${ms.map(m => `<tr><td data-l="稼ぎ方"><b>${hl(m.name_ja)}</b></td><td data-l="いつから">${hl(m.chapter_ja)}</td><td data-l="報酬目安">${hl(m.payout_ja)}</td><td data-l="手配リスク"><span class="tag ${risk(m.heat_risk)}">${esc(m.heat_risk||'—')}</span></td><td data-l="コツ" style="display:block">${hl(m.how_ja)}</td></tr>`).join('')}</tbody></table></div>` : `<p class="empty">一致する稼ぎ方はありません。</p>`;
+  return h + srcList(T.sources);
+},
+cheats(){
+  const C = D.cheats || {};
+  const cats = ['すべて', ...new Set((C.cheats||[]).map(c => c.category).filter(Boolean))];
+  const arrow = {Up:'↑',Down:'↓',Left:'←',Right:'→'};
+  const list = (C.cheats||[]).filter(c => (cheatCat==='すべて' || c.category===cheatCat) && match(c.name_en, c.name_ja, c.unlock_ja, c.note_ja));
+  let h = `<div class="note"><b>入力方法</b>  ${esc(C.how_to_enter_ja)}${(C.warnings_ja||[]).length ? '<br><b>注意</b>  '+C.warnings_ja.map(esc).join(' / ') : ''}${C.total_count_note_ja ? '<br>'+esc(C.total_count_note_ja) : ''}</div>`;
+  h += `<div class="filters">${cats.map(c => `<button data-cat="${esc(c)}" aria-pressed="${c===cheatCat}">${esc(c)}</button>`).join('')}</div>`;
+  h += list.length ? `<div class="grid">${list.map(c => `<div class="card"><div class="tags"><span class="tag">${esc(c.category)}</span>${c.confirmed===false?'<span class="tag hi">未確認</span>':'<span class="tag ok">確認済み</span>'}</div>
+    <h3>${hl(c.name_ja)} <span class="hold">${hl(c.name_en)}</span></h3>
+    ${c.code?.length ? `<div class="code" aria-label="${esc(c.code.join(' '))}">${c.code.map(d => `<span>${arrow[d]||esc(d)}</span>`).join('')}</div>` : '<div class="code unk">コード未判明</div>'}
+    ${c.unlock_ja?`<p><b>解放条件</b>  ${hl(c.unlock_ja)}</p>`:''}${c.note_ja?`<p class="hold">${hl(c.note_ja)}</p>`:''}</div>`).join('')}</div>` : `<p class="empty">一致するチートはありません。</p>`;
+  return h + srcList(C.sources);
+},
+tips(){
+  const T = D.tips || {};
+  const order = {'高':0,'中':1,'低':2};
+  const bt = (T.beginner_tips||[]).filter(t => match(t.title_ja, t.body_ja)).sort((a,b) => (order[a.priority]??1)-(order[b.priority]??1));
+  let h = `<section class="sec"><h2>まず知っておきたいこと</h2><div class="grid">${bt.map(t => `<div class="card"><div class="tags"><span class="tag ${t.priority==='高'?'hi':''}">重要度 ${esc(t.priority||'中')}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p></div>`).join('') || '<p class="empty">一致なし</p>'}</div></section>`;
+  const sy = (T.systems||[]).filter(s => match(s.name_ja, s.body_ja));
+  if(sy.length) h += `<section class="sec"><h2>ゲームの仕組み</h2><div class="grid">${sy.map(s => `<div class="card"><h3>${hl(s.name_ja)}</h3><p>${hl(s.body_ja)}</p></div>`).join('')}</div></section>`;
+  const tbl = (title, rows, cols) => rows.length ? `<section class="sec"><h2>${title}</h2><div class="scroll"><table class="stack"><thead><tr>${cols.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${cols.map(c => `<td data-l="${c[0]}">${hl(r[c[1]])}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>` : '';
+  h += tbl('おすすめ武器', (T.best_weapons||[]).filter(w => match(w.name, w.why_ja, w.where_ja)), [['武器','name'],['理由','why_ja'],['入手','where_ja']]);
+  h += tbl('おすすめ車両', (T.best_vehicles||[]).filter(w => match(w.name, w.why_ja, w.where_ja, w.type_ja)), [['車両','name'],['種類','type_ja'],['理由','why_ja'],['入手','where_ja']]);
+  h += tbl('おすすめ設定', (T.settings_ja||[]).filter(w => match(w.name_ja, w.rec_ja)), [['項目','name_ja'],['おすすめ','rec_ja']]);
+  return h + srcList(T.sources);
+},
+world(){
+  const W = D.world || {};
+  let h = '';
+  const co = (W.collectibles||[]).filter(c => match(c.name_en, c.name_ja, c.how_ja, c.reward_ja));
+  if(co.length) h += `<section class="sec"><h2>収集アイテム</h2><div class="scroll"><table class="stack"><thead><tr><th>種類</th><th>数</th><th>報酬</th><th>探し方</th></tr></thead><tbody>${co.map(c => `<tr><td data-l="種類"><b>${hl(c.name_ja)}</b><br><span class="hold">${hl(c.name_en)}</span></td><td data-l="数" style="white-space:nowrap">${hl(c.count)}</td><td data-l="報酬">${hl(c.reward_ja)}</td><td data-l="探し方" style="display:block">${hl(c.how_ja)}</td></tr>`).join('')}</tbody></table></div></section>`;
+  const ac = (W.activities||[]).filter(a => match(a.name_en, a.name_ja, a.tip_ja, a.unlock_ja, a.reward_ja));
+  if(ac.length) h += `<section class="sec"><h2>アクティビティ・寄り道</h2><div class="grid">${ac.map(a => `<div class="card"><h3>${hl(a.name_ja)} <span class="hold">${hl(a.name_en)}</span></h3>${a.unlock_ja?`<p><b>解放</b>  ${hl(a.unlock_ja)}</p>`:''}${a.reward_ja?`<p><b>報酬</b>  ${hl(a.reward_ja)}</p>`:''}${a.tip_ja?`<p class="tip">${hl(a.tip_ja)}</p>`:''}</div>`).join('')}</div></section>`;
+  const tr = W.trophies || {};
+  if(tr.total_note_ja || tr.highlights?.length){
+    h += `<section class="sec"><h2>トロフィー・実績</h2>${tr.total_note_ja?`<p class="lead">${esc(tr.total_note_ja)}</p>`:''}`;
+    if(tr.missable_ja?.length) h += `<div class="note"><b>取り逃し注意</b><ul style="margin:4px 0 0;padding-left:1.2em">${tr.missable_ja.map(x => `<li>${hl(x)}</li>`).join('')}</ul></div>`;
+    if(tr.platinum_tips_ja?.length) h += `<div class="card" style="margin-bottom:12px"><h3>プラチナ（全トロフィー）攻略のコツ</h3><ul style="margin:0;padding-left:1.2em">${tr.platinum_tips_ja.map(x => `<li>${hl(x)}</li>`).join('')}</ul></div>`;
+    const hi = (tr.highlights||[]).filter(t => match(t.name, t.how_ja));
+    if(hi.length) h += `<div class="grid">${hi.map(t => `<div class="card"><h3>${hl(t.name)}</h3><p>${hl(t.how_ja)}</p></div>`).join('')}</div>`;
+    h += `</section>`;
+  }
+  if(W.completion_100_ja?.length) h += `<section class="sec"><h2>100%達成の条件</h2><ul>${W.completion_100_ja.filter(x => match(x)).map(x => `<li>${hl(x)}</li>`).join('')}</ul></section>`;
+  const se = (W.secrets||[]).filter(s => match(s.title_ja, s.body_ja));
+  if(se.length) h += `<section class="sec"><h2>隠し要素・小ネタ</h2><div class="grid">${se.map(s => `<div class="card">${s.spoiler?'<div class="tags"><span class="tag hi">ネタバレ</span></div>':''}<h3>${hl(s.title_ja)}</h3>${s.spoiler && !spoil ? '<p class="hold">ストーリータブの「ネタバレを表示」で読めます。</p>' : `<p>${hl(s.body_ja)}</p>`}</div>`).join('')}</div></section>`;
+  return (h || '<p class="empty">一致する項目はありません。</p>') + srcList(W.sources);
+},
+map(){
+  const R = (D.world?.regions||[]).filter(r => match(r.name, r.real_world_ja, r.highlights_ja));
+  return `<p class="lead">舞台はフロリダ州をモデルにした架空の州「レオナイダ（Leonida）」。</p>` +
+    (R.length ? `<div class="grid">${R.map(r => `<div class="card"><h2 style="font-size:26px">${hl(r.name)}</h2>${r.real_world_ja?`<span class="hold">モデル: ${hl(r.real_world_ja)}</span>`:''}<p>${hl(r.highlights_ja)}</p></div>`).join('')}</div>` : '<p class="empty">一致する地域はありません。</p>');
+},
+social(){
+  const S = D.social || {};
+  const st = s => /修正/.test(s)?'hi':/有効/.test(s)?'ok':'';
+  let h = `<p class="lead">X（旧Twitter）や Reddit でプレイヤーが共有している発見を、記事での裏付けとあわせてまとめています。「未確認」は報告ベースです。</p>`;
+  const ct = (S.community_tips||[]).filter(t => match(t.title_ja, t.body_ja));
+  if(ct.length) h += `<section class="sec"><h2>プレイヤー発の小技</h2><div class="grid">${ct.map(t => `<div class="card"><div class="tags"><span class="tag">${esc(t.origin)}</span><span class="tag ${st(t.status_ja)}">${esc(t.status_ja)}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p></div>`).join('')}</div></section>`;
+  const gl = (S.glitches||[]).filter(t => match(t.title_ja, t.body_ja));
+  if(gl.length) h += `<section class="sec"><h2>バグ・グリッチ（不具合を利用した技）</h2><div class="grid">${gl.map(t => `<div class="card"><div class="tags"><span class="tag ${st(t.status_ja)}">${esc(t.status_ja)}</span></div><h3>${hl(t.title_ja)}</h3><p>${hl(t.body_ja)}</p></div>`).join('')}</div></section>`;
+  const pa = (S.patches||[]).filter(p => match(p.version, p.summary_ja));
+  if(pa.length) h += `<section class="sec"><h2>アップデート履歴</h2><div class="scroll"><table class="stack"><thead><tr><th>バージョン</th><th>日付</th><th>内容</th></tr></thead><tbody>${pa.map(p => `<tr><td data-l="バージョン" style="white-space:nowrap"><b>${hl(p.version)}</b></td><td data-l="日付" style="white-space:nowrap">${esc(p.date)}</td><td data-l="内容" style="display:block">${hl(p.summary_ja)}</td></tr>`).join('')}</tbody></table></div></section>`;
+  const nw = (S.news_ja||[]).filter(n => match(n.title_ja, n.body_ja));
+  if(nw.length) h += `<section class="sec"><h2>ニュース</h2>${nw.map(n => `<div class="mis" style="grid-template-columns:auto minmax(0,1fr)"><span class="hold" style="white-space:nowrap">${esc(n.date)}</span><div><h3>${hl(n.title_ja)}</h3><p style="font-size:15px">${hl(n.body_ja)}</p></div></div>`).join('')}</section>`;
+  return h + srcList(S.sources);
+},
+sources(){
+  const groups = [['ストーリー', D.missions?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
+  return `<p class="lead">このアプリの内容はすべて以下の公開ページを要約したものです。詳しくは各ページを確認してください。</p>` +
+    groups.filter(g => g[1]?.length).map(g => `<section class="sec"><h2>${g[0]}</h2><ul class="src">${g[1].map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join('')}</ul></section>`).join('');
+}
+};
+
+function render(){
+  $('#tabs').innerHTML = TABS.map(([k, l]) => `<button role="tab" aria-selected="${k===tab}" data-tab="${k}">${l}</button>`).join('');
+  $('#view').innerHTML = V[tab]();
+  drawMap();
+}
+function go(t){ tab = t; try{ history.replaceState(null, '', '#'+t) }catch(e){ location.hash = t } render(); }
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-tab]'); if(t){ go(t.dataset.tab); return }
+  const c = e.target.closest('[data-cat]'); if(c){ cheatCat = c.dataset.cat; render(); return }
+  if(e.target.id === 'spo'){ spoil = !spoil; render(); return }
+  if(e.target.id === 'rst'){
+    if(e.target.dataset.arm){ done = {}; store.set('done', done); render(); }
+    else { e.target.dataset.arm = 1; e.target.textContent = 'もう一度押すと全解除'; }
+    return;
+  }
+  if(e.target.id === 'exp'){
+    const txt = JSON.stringify(Object.keys(done));
+    navigator.clipboard?.writeText(txt).then(() => $('#msg').textContent = 'コピーしました', () => $('#msg').textContent = 'コピーできませんでした');
+  }
+});
+document.addEventListener('change', e => {
+  const k = e.target.dataset?.k; if(!k) return;
+  if(e.target.checked) done[k] = 1; else delete done[k];
+  store.set('done', done);
+  e.target.closest('.mis').classList.toggle('done', e.target.checked);
+  const sec = e.target.closest('.chap'); const no = sec.id.slice(3);
+  const c = chapters.find(c => String(c.no) === no);
+  sec.querySelector('.cnt').textContent = `${(c.missions||[]).filter(m => done[c.no+':'+m.name]).length} / ${(c.missions||[]).length}`;
+  drawMap();
+});
+let qt;
+$('#q').addEventListener('input', e => { clearTimeout(qt); qt = setTimeout(() => { q = e.target.value.trim(); render(); }, 150) });
+addEventListener('hashchange', () => { const t = hashTab(); if(t !== tab){ tab = t; render(); } });
+if(D.updated) $('#upd').textContent = ` 情報更新: ${D.updated}`;
+render();
+}
+</script>

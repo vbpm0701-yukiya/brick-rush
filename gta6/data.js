@@ -1,5 +1,5 @@
 window.GTA6 = {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "missions": {
   "chapters": [
    {
@@ -2702,6 +2702,238 @@ window.GTA6 = {
    {
     "title": "Outlook Respawn: GTA 6 Online plans remain under wraps",
     "url": "https://respawn.outlookindia.com/gaming/gaming-news/gta-6-online-plans-remain-under-wraps-ahead-of-november-release"
+   }
+  ]
+ },
+ "missables": {
+  "intro_ja": "GTA6は章（チャプター）が進むと戻れない要素がある。章ごとの「ポイント・オブ・ノーリターン（引き返せない地点）」の前に手動セーブを別スロットに残すのが基本。",
+  "chapters": [
+   {
+    "chapter": "Chapter 1",
+    "pnr_ja": "Tourist Trap 開始で確定（Recalibration 前にもセーブ推奨とするガイドあり）",
+    "items": [
+     {
+      "title_ja": "手持ち現金・BuckMe 当座預金・床下の隠し金を失う",
+      "body_ja": "Tourist Trap 以降は失われる。Family Savings（家族貯金）だけは残るので、残したいお金は先に貯金へ。武器と服は残る。",
+      "kind": "お金",
+      "level": "高"
+     },
+     {
+      "title_ja": "Jason の家（Key Lento）と所有車両を失う",
+      "body_ja": "Ultimate Edition の車も含めて所有車両が消えるとする報告あり。改造に大金をかけない。",
+      "kind": "所持品",
+      "level": "高"
+     },
+     {
+      "title_ja": "Shirley の頼み事 2 件",
+      "body_ja": "Get Shirley's Rum と Steal the Scooter は Chapter 1 限定。Tourist Trap 前に済ませる。",
+      "kind": "サイドミッション",
+      "level": "高"
+     },
+     {
+      "title_ja": "Race Against Yago / This Is a Free Call From...（Lucia）",
+      "body_ja": "Chapter 1 で取り逃すとするガイドがある。Race Against Yago は Chapter 3 の期限付きとする記事もあり、章の扱いは食い違う。",
+      "kind": "サイドミッション",
+      "level": "中"
+     },
+     {
+      "title_ja": "Pipework の Macizo Cigars 3 本",
+      "body_ja": "Mandy が庭に投げる葉巻の箱。素通りすると消える。",
+      "kind": "アイテム",
+      "level": "中"
+     },
+     {
+      "title_ja": "Donnie のリボルバー、Andy のジャケット",
+      "body_ja": "Chapter 終了で入手できなくなるとされる。",
+      "kind": "アイテム",
+      "level": "中"
+     },
+     {
+      "title_ja": "Lucia のバルコニー瞑想（Jason の家）",
+      "body_ja": "Down to Earth 後に可能。トロフィー「Positive Mental Attitude」に関わるとされるが、11/21 のアップデートで不要になったという報告もある。念のため回収しておく。",
+      "kind": "トロフィー",
+      "level": "中"
+     }
+    ]
+   },
+   {
+    "chapter": "Chapter 2",
+    "pnr_ja": "Checking Out 開始で確定",
+    "items": [
+     {
+      "title_ja": "Starlet Motel のカード・雑誌",
+      "body_ja": "Checking Out でモーテルがセーフハウス（隠れ家）でなくなるため、先に回収する。",
+      "kind": "収集",
+      "level": "高"
+     },
+     {
+      "title_ja": "Wyman の Dominator イベント",
+      "body_ja": "モーテルを離れると発生しなくなる。",
+      "kind": "イベント",
+      "level": "中"
+     },
+     {
+      "title_ja": "1 万 5 千ドル以上を用意して Delights の用事を済ませる",
+      "body_ja": "Checking Out 開始前の準備として挙げられている。",
+      "kind": "お金",
+      "level": "中"
+     },
+     {
+      "title_ja": "Lucia の家賃は早めに払う",
+      "body_ja": "遅れると Linda が部屋代を上げてくる。",
+      "kind": "お金",
+      "level": "低"
+     },
+     {
+      "title_ja": "その章で出会う Strangers & Freaks",
+      "body_ja": "章内で NPC を見つけないと始まらない連続ミッションがあるとするガイドがある。Chapter 2 で完全に取り逃すものは少ないとの見方が多数。",
+      "kind": "サイドミッション",
+      "level": "低"
+     }
+    ]
+   },
+   {
+    "chapter": "Chapter 3",
+    "pnr_ja": "章の終了まで",
+    "items": [
+     {
+      "title_ja": "Security Expert の腕時計",
+      "body_ja": "向かいの寝室の収集品。Nicole を連れ出す前に取らないと戻れない。",
+      "kind": "収集",
+      "level": "高"
+     },
+     {
+      "title_ja": "限定武器 2 種",
+      "body_ja": "The Missing Link の Monty's 1992 Pistol、Safe Word の Gil's Kalinga .50。",
+      "kind": "武器",
+      "level": "高"
+     },
+     {
+      "title_ja": "Yago のストリートレース",
+      "body_ja": "期限付きのレースがある。",
+      "kind": "サイドミッション",
+      "level": "中"
+     },
+     {
+      "title_ja": "像を残したなら Halifax に連絡",
+      "body_ja": "Dubious Provenance で像を手元に残した場合、Chapter 3 終了前に Halifax へ連絡が必要。",
+      "kind": "選択",
+      "level": "中"
+     },
+     {
+      "title_ja": "物語上の選択",
+      "body_ja": "Dealer's Choice（Pure / Cut）、Dubious Provenance（Halifax を生かす / 殺す）。展開への影響は小さいとされる。",
+      "kind": "選択",
+      "level": "低"
+     }
+    ]
+   },
+   {
+    "chapter": "Chapter 4",
+    "pnr_ja": "Sunset（Y Hotel フロントで伝言を受け取る）で Chapter 5 へ確定",
+    "items": [
+     {
+      "title_ja": "Find Felipe は Power Play より前に",
+      "body_ja": "Power Play を始めると進められなくなる。",
+      "kind": "サイドミッション",
+      "level": "高"
+     },
+     {
+      "title_ja": "Shayna の電話（Lucia のみ）",
+      "body_ja": "期限付きで取り逃しうる。",
+      "kind": "サイドミッション",
+      "level": "中"
+     },
+     {
+      "title_ja": "BuckMe 口座の凍結",
+      "body_ja": "Chapter 5 移行で口座が凍結されるという情報あり。必要な買い物は済ませ、手動セーブを残す。",
+      "kind": "お金",
+      "level": "中"
+     }
+    ]
+   },
+   {
+    "chapter": "Chapter 5・エンディング",
+    "pnr_ja": "Protective Custody（最終の確定地点は Honest Abe / Abe の事務所での署名 / Unfinished Business と情報源で異なる）",
+    "items": [
+     {
+      "title_ja": "ベストエンドの条件を先に満たす",
+      "body_ja": "関係値（Jason と Lucia の仲）最大、犯罪プロフィールが Professional か Hardened、Family Savings 200 万ドル。確定地点の前に達成しておく。",
+      "kind": "エンディング",
+      "level": "高"
+     },
+     {
+      "title_ja": "VC Baby で Mattia を助けるか",
+      "body_ja": "結末に関わる選択。",
+      "kind": "選択",
+      "level": "高"
+     },
+     {
+      "title_ja": "Protective Custody の選択",
+      "body_ja": "Méndez を撃つか取引を受けるか。取引を受けると The End of the Road を飛ばして終わる。開始前に手動セーブ。",
+      "kind": "選択",
+      "level": "高"
+     }
+    ]
+   }
+  ],
+  "safe_ja": [
+   "100% 達成（全 35 項目）はクリア後のフリーロームでも進められるので、取り逃しはないとされる。",
+   "Strangers & Freaks の取り逃しミッションは 100% には基本不要。ただしトロフィーに数えるかはガイドで食い違う。",
+   "武器と服は Chapter 1 の確定地点を越えても残る。"
+  ],
+  "sources": [
+   {
+    "title": "ComicBook.com - Every Major Missable Mission & Reward in Each Chapter",
+    "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+   },
+   {
+    "title": "Vice - Chapter 3 Missables",
+    "url": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/"
+   },
+   {
+    "title": "Vice - Chapter 2 Missables",
+    "url": "https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/"
+   },
+   {
+    "title": "Beebom - Chapter 2 Missables",
+    "url": "https://beebom.com/gta-6-chapter-2-missables-items/"
+   },
+   {
+    "title": "Skycoach - All Missables in Chapter 1",
+    "url": "https://skycoach.gg/blog/gta-6/articles/all-missables"
+   },
+   {
+    "title": "Promptowy - Do side missions disappear",
+    "url": "https://promptowy.com/en/gta-6/gta-6-missable-missions/"
+   },
+   {
+    "title": "TheGamer - Before Completing the First Chapter",
+    "url": "https://www.thegamer.com/gta-6s-act-1-has-a-big-point-of-no-return-and-youll-lose-everything/"
+   },
+   {
+    "title": "Game8 - Missables and Points of No Return",
+    "url": "https://game8.co/games/GTA-6/archives/638531"
+   },
+   {
+    "title": "Pro-Gamer - Chapter 1 Point of No Return (Tourist Trap)",
+    "url": "https://pro-gamer.gg/gta-6-chapter-1-act-1-point-of-no-return-guide-tourist-trap-what-you-lose-buckme/"
+   },
+   {
+    "title": "Metaforge - Chapter 1 Missables",
+    "url": "https://metaforge.app/gta-6/gta-6-chapter-1-missables-point-of-no-return"
+   },
+   {
+    "title": "TheGamesWiki - Missable Content and Points of No Return",
+    "url": "https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return"
+   },
+   {
+    "title": "GameSpot - All Missable Missions",
+    "url": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+   },
+   {
+    "title": "PowerPyx - All Strangers & Freaks",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
    }
   ]
  }

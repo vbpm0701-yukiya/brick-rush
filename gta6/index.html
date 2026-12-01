@@ -109,12 +109,13 @@ const store = {
   set(k, v){ try{ localStorage.setItem('gta6:'+k, JSON.stringify(v)) }catch(e){} }
 };
 let done = store.get('done', {});
+let got = store.get('miss', {});
 let spoil = false;
 let cheatCat = 'すべて';
 let q = '';
 
 const TABS = [
-  ['story','ストーリー'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
+  ['story','ストーリー'],['missables','取り逃し'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
   ['world','収集・遊び'],['map','地域'],['social','X・コミュニティ'],['sources','出典']
 ];
 const hashTab = () => { const h = location.hash.slice(1); return TABS.some(t => t[0] === h) ? h : 'story' };
@@ -222,6 +223,27 @@ story(){
   }
   return h + srcList(M.sources);
 },
+missables(){
+  const X = D.missables || {};
+  const lv = l => l==='高'?'hi':l==='低'?'ok':'';
+  let h = `<p class="lead">${esc(X.intro_ja)} チェックはこの端末に保存されます。</p>`;
+  let any = false;
+  (X.chapters||[]).forEach((c, ci) => {
+    const it = (c.items||[]).map((x, i) => ({...x, i})).filter(x => match(x.title_ja, x.body_ja, x.kind, c.chapter));
+    if(!it.length) return; any = true;
+    const f = (c.items||[]).filter((x, i) => got[ci+':'+i]).length;
+    h += `<section class="chap"><div class="chap-h"><h2>${esc(c.chapter)}</h2><span class="cnt" data-xc="${ci}">${f} / ${(c.items||[]).length}</span></div>`;
+    if(c.pnr_ja) h += `<div class="note" style="margin:8px 0 4px"><b>引き返せない地点</b>  ${hl(c.pnr_ja)}</div>`;
+    h += it.map(x => { const k = ci+':'+x.i; const id = 'x-'+ci+'-'+x.i;
+      return `<div class="mis ${got[k]?'done':''}"><input type="checkbox" id="${id}" data-x="${k}" ${got[k]?'checked':''}>
+      <label for="${id}"><h3>${hl(x.title_ja)}</h3></label>
+      <div class="body"><div class="tags"><span class="tag ${lv(x.level)}">重要度 ${esc(x.level)}</span><span class="tag">${esc(x.kind)}</span></div><p>${hl(x.body_ja)}</p></div></div>` }).join('');
+    h += `</section>`;
+  });
+  if(!any) h += `<p class="empty">「${esc(q)}」に一致する項目はありません。</p>`;
+  if(X.safe_ja?.length) h += `<section class="sec"><h2>取り逃さなくて大丈夫なもの</h2><ul>${X.safe_ja.map(x => `<li>${hl(x)}</li>`).join('')}</ul></section>`;
+  return h + srcList(X.sources);
+},
 money(){
   const T = D.tips || {};
   const ms = (T.money_methods||[]).filter(m => match(m.name_ja, m.how_ja, m.chapter_ja, m.payout_ja));
@@ -299,7 +321,7 @@ social(){
   return h + srcList(S.sources);
 },
 sources(){
-  const groups = [['ストーリー', D.missions?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
+  const groups = [['ストーリー', D.missions?.sources],['取り逃し', D.missables?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
   return `<p class="lead">このアプリの内容はすべて以下の公開ページを要約したものです。詳しくは各ページを確認してください。</p>` +
     groups.filter(g => g[1]?.length).map(g => `<section class="sec"><h2>${g[0]}</h2><ul class="src">${g[1].map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join('')}</ul></section>`).join('');
 }
@@ -327,6 +349,15 @@ document.addEventListener('click', e => {
   }
 });
 document.addEventListener('change', e => {
+  const x = e.target.dataset?.x;
+  if(x){
+    if(e.target.checked) got[x] = 1; else delete got[x];
+    store.set('miss', got);
+    e.target.closest('.mis').classList.toggle('done', e.target.checked);
+    const ci = x.split(':')[0]; const c = D.missables.chapters[ci];
+    document.querySelector(`[data-xc="${ci}"]`).textContent = `${c.items.filter((_, i) => got[ci+':'+i]).length} / ${c.items.length}`;
+    return;
+  }
   const k = e.target.dataset?.k; if(!k) return;
   if(e.target.checked) done[k] = 1; else delete done[k];
   store.set('done', done);

@@ -75,6 +75,17 @@ main{padding-block:24px 64px}
 table{border-collapse:collapse;width:100%;font-size:14.5px}
 th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font-size:13px;color:var(--muted)}
+.strand{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.strand-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.strand details{border-top:1px solid var(--rule);padding:10px 0}
+.strand details:last-child{padding-bottom:0}
+.strand summary{cursor:pointer;font-weight:700;display:flex;gap:10px;align-items:center;list-style:none}
+.strand summary::-webkit-details-marker{display:none}
+.strand summary::before{content:"+";width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--chip);color:var(--muted);flex:none;font-weight:900}
+.strand details[open] summary::before{content:"−"}
+.strand summary input{width:20px;height:20px;accent-color:var(--sea);margin:0 0 0 auto;flex:none}
+.steps{margin:8px 0 4px;padding-left:1.4em;display:grid;gap:4px;font-size:15px}
+.meta2{font-size:14.5px;display:grid;gap:3px;margin-top:6px}
 .src li{margin-bottom:4px;overflow-wrap:anywhere;font-size:14.5px}
 .empty{color:var(--muted);padding:30px 0}
 mark{background:color-mix(in srgb,var(--pink) 35%,transparent);color:inherit;border-radius:3px}
@@ -110,12 +121,13 @@ const store = {
 };
 let done = store.get('done', {});
 let got = store.get('miss', {});
+let sdone = store.get('side', {});
 let spoil = false;
 let cheatCat = 'すべて';
 let q = '';
 
 const TABS = [
-  ['story','ストーリー'],['missables','取り逃し'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
+  ['story','ストーリー'],['missables','取り逃し'],['side','頼み事'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
   ['world','収集・遊び'],['map','地域'],['social','X・コミュニティ'],['sources','出典']
 ];
 const hashTab = () => { const h = location.hash.slice(1); return TABS.some(t => t[0] === h) ? h : 'story' };
@@ -244,6 +256,33 @@ missables(){
   if(X.safe_ja?.length) h += `<section class="sec"><h2>取り逃さなくて大丈夫なもの</h2><ul>${X.safe_ja.map(x => `<li>${hl(x)}</li>`).join('')}</ul></section>`;
   return h + srcList(X.sources);
 },
+side(){
+  const S = D.side || {};
+  const st = (S.strands||[]);
+  if(!st.length) return '<p class="empty">頼み事のデータはまだありません。</p>';
+  const order = c => { const m = String(c||'').match(/\d/); return m ? +m[0] : 9 };
+  const chs = [...new Set(st.map(x => x.chapter || 'いつでも'))].sort((a,b) => order(a)-order(b));
+  let h = `<p class="lead">サイドミッション（頼み事）を依頼人ごとにまとめました。ミッション名を開くと具体的な手順が出ます。右のチェックで完了を記録できます。</p>`;
+  let any = false;
+  chs.forEach(ch => {
+    const list = st.map((x, i) => ({...x, i})).filter(x => (x.chapter || 'いつでも') === ch && match(x.giver, x.giver_ja, x.start_ja, x.note_ja, ...(x.missions||[]).flatMap(m => [m.name, m.tips_ja, m.reward_ja, ...(m.steps_ja||[])])));
+    if(!list.length) return; any = true;
+    h += `<section class="chap"><div class="chap-h"><h2>${esc(ch)}</h2><span class="cnt">${list.length} 人</span></div>`;
+    h += list.map(x => {
+      const ms = x.missions || [];
+      const f = ms.filter((m, j) => sdone[x.i+':'+j]).length;
+      const miss = x.missable_ja && !/^なし/.test(x.missable_ja);
+      return `<div class="strand"><div class="strand-h"><h3 style="font-size:19px">${hl(x.giver_ja || x.giver)} <span class="hold">${hl(x.giver)}</span></h3><span class="tag ok" data-sc="${x.i}">${f} / ${ms.length}</span></div>
+      <div class="meta2">${x.start_ja ? `<p><b>開始</b>  ${hl(x.start_ja)}</p>` : ''}${x.missable_ja ? `<p style="color:${miss ? 'var(--sun)' : 'inherit'}"><b>取り逃し</b>  ${hl(x.missable_ja)}</p>` : ''}${x.strand_reward_ja ? `<p><b>全部終えた報酬</b>  ${hl(x.strand_reward_ja)}</p>` : ''}${x.note_ja ? `<p class="hold">${hl(x.note_ja)}</p>` : ''}</div>
+      <div style="margin-top:8px">${ms.map((m, j) => { const k = x.i+':'+j; return `<details ${q ? 'open' : ''}><summary><span>${hl(m.name)}</span><input type="checkbox" data-s="${k}" ${sdone[k]?'checked':''} aria-label="${esc(m.name)} 完了"></summary>
+        ${(m.steps_ja||[]).length ? `<ol class="steps">${m.steps_ja.map(t => `<li>${hl(t)}</li>`).join('')}</ol>` : '<p class="hold" style="margin-top:6px">手順の詳細は情報源で確認できませんでした。</p>'}
+        ${m.tips_ja ? `<p class="tip">${hl(m.tips_ja)}</p>` : ''}${m.reward_ja ? `<p style="font-size:14.5px"><b>報酬</b>  ${hl(m.reward_ja)}</p>` : ''}</details>` }).join('')}</div></div>`;
+    }).join('');
+    h += `</section>`;
+  });
+  if(!any) h += `<p class="empty">「${esc(q)}」に一致する頼み事はありません。</p>`;
+  return h + srcList(S.sources);
+},
 money(){
   const T = D.tips || {};
   const ms = (T.money_methods||[]).filter(m => match(m.name_ja, m.how_ja, m.chapter_ja, m.payout_ja));
@@ -321,7 +360,7 @@ social(){
   return h + srcList(S.sources);
 },
 sources(){
-  const groups = [['ストーリー', D.missions?.sources],['取り逃し', D.missables?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
+  const groups = [['ストーリー', D.missions?.sources],['頼み事', D.side?.sources],['取り逃し', D.missables?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
   return `<p class="lead">このアプリの内容はすべて以下の公開ページを要約したものです。詳しくは各ページを確認してください。</p>` +
     groups.filter(g => g[1]?.length).map(g => `<section class="sec"><h2>${g[0]}</h2><ul class="src">${g[1].map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join('')}</ul></section>`).join('');
 }
@@ -349,6 +388,14 @@ document.addEventListener('click', e => {
   }
 });
 document.addEventListener('change', e => {
+  const sk = e.target.dataset?.s;
+  if(sk){
+    if(e.target.checked) sdone[sk] = 1; else delete sdone[sk];
+    store.set('side', sdone);
+    const si = sk.split(':')[0]; const ms = D.side.strands[si].missions || [];
+    document.querySelector(`[data-sc="${si}"]`).textContent = `${ms.filter((_, j) => sdone[si+':'+j]).length} / ${ms.length}`;
+    return;
+  }
   const x = e.target.dataset?.x;
   if(x){
     if(e.target.checked) got[x] = 1; else delete got[x];

@@ -2936,5 +2936,1008 @@ window.GTA6 = {
     "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
    }
   ]
+ },
+ "side": {
+  "strands": [
+   {
+    "giver": "Shirley",
+    "giver_ja": "シャーリー",
+    "chapter": "Chapter 1",
+    "start_ja": "チャプター1、ジェイソンで。キー・レントのジェイソン宅の隣人。家の前を車で通りかかると呼び止められ、話しかけて引き受けると開始。",
+    "missable_ja": "取り逃しあり。チャプター1限定で、ストーリーミッション『Tourist Trap』を開始する（チャプター2へ進む）と2件とも永久に消える。",
+    "missions": [
+     {
+      "name": "Get Shirley's Rum",
+      "steps_ja": [
+       "キー・レントのシャーリー宅前を通り、呼び止められたら話しかけて依頼を受ける",
+       "マップに表示される南側の酒店「Three Sheets Liquor」へ行く",
+       "店内に入り店員を見てX/Aボタンで『シャーリーのラム』を頼み、受け取る",
+       "シャーリー宅へ戻ってラムを渡すと完了"
+      ],
+      "tips_ja": "チャプター2に進む前に済ませること。",
+      "reward_ja": "Focus（集中力）のバフ（Push Square）"
+     },
+     {
+      "name": "Steal the Scooter",
+      "steps_ja": [
+       "『Get Shirley's Rum』完了後、ゲーム内で約1日待ってからキー・レントのシャーリー宅へ行く",
+       "水路を挟んだ向かいにある隣人ペギーの家へ。赤い電動シニアカー（スクーター）が家の前の階段下に停まっている",
+       "近づくとペギーがバルコニーに出てくる。『スクーター会社の回収係だ』と嘘で言いくるめるか、そのまま奪うかを選ぶ（嘘でもペギーはカスタマーサービスに電話するため、結局奪う展開になる）",
+       "スクーターに乗って走り出す（ペギーが追いかけてくるがスクーターと同じ速度しか出ない）",
+       "シャーリー宅へ戻ると彼女がポーチのドアを開けるので、スクーターをポーチ／家の中まで乗り入れて完了"
+      ],
+      "tips_ja": "ガイドによってはスクーターを家の中まで完全に入れないと完了しないとある。",
+      "reward_ja": "シャーリーの車をいつでも使えるようになる（一部ガイド）／報酬なし(N/A)とするガイドもあり"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "Strangers & Freaks扱いか否か・100%達成に必要か否かでガイドが食い違う（GTABase英語版：トロフィー/100%不要、独語版：100%必要、Push Square：正式なS&Fではない、Bloxodes：S&Fトロフィー対象外）。Steal the Scooterの報酬も『車使用可』と『なし』で食い違い。"
+   },
+   {
+    "giver": "Kirk",
+    "giver_ja": "カーク",
+    "chapter": "Chapter 1",
+    "start_ja": "チャプター1から。カークのスカンクエイプのチラシ（例：ハムレットの『Skeeter's』バー）を読むと連絡先に追加されるので、夜に電話して開始。初回の合流地点はペリカン川付近。",
+    "missable_ja": "なし（ただしチャプター1では完結できず、最終話はチャプター2以降・ルシア限定）",
+    "missions": [
+     {
+      "name": "Search for the Skunk Ape",
+      "steps_ja": [
+       "チラシを読み、連絡先からカークに電話（夜のみ。昼なら自宅で寝て夜まで時間を進める）",
+       "トラックのそばで『スカンクエイプの花粉』で顔が変形したカークと合流",
+       "スカンクエイプ（Mr. Mangrove）を探す：カークのドローンを追う",
+       "物音を調べる",
+       "周辺でMr. Mangroveを探す",
+       "人型の木を調べる（ジェイソンが突然気を失うイベント）",
+       "トラックに戻る"
+      ],
+      "tips_ja": "夜限定。次の依頼は完了後すぐには来ず、カークからのメールを待つ必要がある（他の依頼をこなして時間を進めると良い）。",
+      "reward_ja": "$1,000（スカンクエイプに助けられた後、カークから送金）"
+     },
+     {
+      "name": "Search for Tree Effigies",
+      "steps_ja": [
+       "『Search for the Skunk Ape』完了後、カークからのメールを待つ",
+       "ペリカン・バレーの沼地にある木彫りの像（Tree Effigy）を3つ探す（順不同）",
+       "各像に近づいて調べ、場所をカークに送る",
+       "3つ目を調べた時点で自動的に完了"
+      ],
+      "tips_ja": "1つ目は見つけやすいが、残り2つは非常に分かりにくい場所に隠されている。",
+      "reward_ja": ""
+     },
+     {
+      "name": "Help Kirk Find Mr. Mangrove",
+      "steps_ja": [
+       "『Search for Tree Effigies』完了後、数日待つとカークからメールが届く（チャプター2以降・ルシアのみ・夜のみ）",
+       "コットンマウス湖付近でカークと合流し、彼のヘリに乗り込む（乗った時点で固有麻酔銃『Mister Mangrove Laird 350』を自動入手）",
+       "ヘリのサーチライトが照らす場所を確認していると、やがてカークがMr. Mangroveを発見",
+       "最後に『Mr. Mangroveを撃つ／カークを撃つ／誰も撃たない』の選択"
+      ],
+      "tips_ja": "麻酔銃は別途チャレンジ不要でヘリ搭乗時に入手。",
+      "reward_ja": "固有麻酔銃 Mister Mangrove Laird 350。Mr. Mangrove（スカンクエイプ）を撃つとBuckMeで$10,000、撃たなければ追加報酬なし"
+     }
+    ],
+    "strand_reward_ja": "合計最大$11,000＋固有麻酔銃。Strangers & Freaksトロフィー対象（PowerPyx）",
+    "note_ja": "第1話の開始条件として『夜のみ』は複数ガイドで一致。"
+   },
+   {
+    "giver": "Cal Hampton",
+    "giver_ja": "カル・ハンプトン",
+    "chapter": "Chapter 1",
+    "start_ja": "チャプター1のメインミッション『Feng Shui』完了後、カルからジェイソンにメールが届く。マリアナ郡ギャンビット・ベイの指定地点。",
+    "missable_ja": "",
+    "missions": [
+     {
+      "name": "Catch A Bigger Fish",
+      "steps_ja": [
+       "『Feng Shui』後にカルからのメール（挑戦状）を受け取る",
+       "ボートでギャンビット・ベイの指定地点へ向かう",
+       "車両メニューから『Anchor』を選んで錨を下ろし、ボートを固定",
+       "基本の『Small Saltwater Lure』で釣りをする（狙った地点の少し先へキャストし、当たりを待ってからフック）",
+       "2lbを超えるStoplight Parrotfish（ブダイの一種）を釣り上げる",
+       "釣った魚をカルに送って完了"
+      ],
+      "tips_ja": "指定地点以外で釣った魚ではトロフィーにならない。魚はキャッチ＆リリースで持ち帰り不可。重量は運次第なので何度か粘る。",
+      "reward_ja": "Focus上昇、ブロンズトロフィー『Baited My Tackle』"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "カル関連の『Unwanted Attention』『Recalibration』『Gone Fishing』はメインストーリー扱いで本サイドではない。"
+   },
+   {
+    "giver": "Kenton Rees",
+    "giver_ja": "ケントン・リース",
+    "chapter": "Chapter 1",
+    "start_ja": "チャプター1の必須ミッション『Island Dreams』（キー・レント東側のケントンの店）完了後、ケントンから店に戻るようメール。ボートを自由に使え、スキューバ装備と金属探知機をもらえる。",
+    "missable_ja": "",
+    "missions": [
+     {
+      "name": "Search the Dive Sites",
+      "steps_ja": [
+       "『Island Dreams』完了後、ケントンの店（Island Dreams Boat Charters）でボート・装備を借りる",
+       "マップ上の紫の宝箱アイコン（キー・レント南方の沈没船ダイブサイト）へ向かう",
+       "潜水したら金属探知機を構え、ゆっくり振って方向を探る（宝の近くで緑に光る）",
+       "宝（遺物）を回収する",
+       "回収後ケントンの店へ戻って売却"
+      ],
+      "tips_ja": "沈没船は Nuestra Señora de la Ética Laxa（5個）、Nuestra Señora de la Noche（7個）など。Nuestra Señora del Ocio を含む3隻とする情報もある。進捗は Progress > Collections で確認可能。",
+      "reward_ja": "発見1つごと・セットごとに現金（ケントンへ売却）"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "トロフィー有無で食い違い。宝の総数（12個説など）や、収集だけで完了扱いか売却が必要かもガイドで異なる。"
+   },
+   {
+    "giver": "Kyle McKittrick",
+    "giver_ja": "カイル・マッキトリック",
+    "chapter": "Chapter 2",
+    "start_ja": "チャプター2。ケリー郡／ポート・ゲルホーンの『Starlet Motel』受付外にあるパイロット募集チラシから。飛行場はモーテル東（北東）のマッキトリック農場。",
+    "missable_ja": "なし（Collect Chemicalsは取り逃し不可と明記）",
+    "missions": [
+     {
+      "name": "Check Out McKittrick Farm",
+      "steps_ja": [
+       "スターレット・モーテルのチラシを確認し、マッキトリック農場へ",
+       "近づくとカイルが農薬散布機で着陸。降りてきた彼と話して引き受ける（手を怪我したため代わりに散布を頼まれる）",
+       "農薬散布機で離陸し、マーカーの畑に散布する",
+       "散布目標が達成されたら滑走路へ戻る",
+       "十分手前から滑走路に機首を合わせ、減速して着陸",
+       "カイルと話して完了"
+      ],
+      "tips_ja": "",
+      "reward_ja": "$400"
+     },
+     {
+      "name": "Collect Chemicals for Kyle",
+      "steps_ja": [
+       "前話完了後、約1日待つとカイルからメール。レナード郡にマーカーが出る",
+       "施設のゲートにいる女性と話して中に入れてもらう",
+       "バンを調べる。ギャングは$5,000を要求：払えば戦闘回避、払わなければ奪って銃撃の中を脱出",
+       "バンでカイルの農場へ運び、納屋に駐車して報酬受け取りで完了"
+      ],
+      "tips_ja": "報酬は$1,000なので$5,000払うと赤字。",
+      "reward_ja": "$1,000＋カイル農場の変異イチゴが食べられるようになる（一時的なステータス上昇、デメリットなし）"
+     },
+     {
+      "name": "Buddy? (Check on Kyle)",
+      "steps_ja": [
+       "前話の後、カイルからメール（チャプター3になることが多い）",
+       "農場が警察に包囲されている",
+       "エンディング1：カイルと話す→カイルが警察を倒す",
+       "エンディング2：警察と話す→Mutandisのエージェントを追い、防護服を着て納屋に入り、カイルを倒す"
+      ],
+      "tips_ja": "どちらのエンディングでもストランド完了扱い。",
+      "reward_ja": "$5,000（警察協力ルートのみとするガイドあり）"
+     }
+    ],
+    "strand_reward_ja": "Strangers & Freaksトロフィー対象",
+    "note_ja": "『Buddy?』はPowerPyxではチャプター2扱いだが、実際のメール受信はチャプター3との報告多数。$5,000の支払いルートも食い違い。"
+   },
+   {
+    "giver": "Billy",
+    "giver_ja": "ビリー",
+    "chapter": "Chapter 2",
+    "start_ja": "チャプター2のストーリー『Coffee Break』後、Scarlet/Starlet Motelのカフェテリアで自動的にワイマンと出会い、ケリー郡の『Thrillbilly Mud Club』へ。",
+    "missable_ja": "",
+    "missions": [
+     {
+      "name": "Thrillbillies",
+      "steps_ja": [
+       "Coffee Break後、モーテルでワイマンと会いマッド・クラブへ",
+       "入口のスーベニアショップでジェイソンとルシア両方の服を購入",
+       "『Roostere's Rentals』でダートバイク（Manchez か Sanchez）をレンタル",
+       "レースに出場し、ビリーのライダーのうち少なくとも1人より先にゴール",
+       "クラブで賞金を受け取る"
+      ],
+      "tips_ja": "自分のバイクは不要。全体1位でなくてもビリーの仲間1人に勝てば完了。",
+      "reward_ja": "順位に応じた賞金（1位$2,500）"
+     },
+     {
+      "name": "Twist Wrist, Smash, Grab",
+      "steps_ja": [
+       "ポート・ゲルホーンのベンチのマーカーでビリーと会う（Highwayman Sanchezを用意してくれる）",
+       "バイクでビリーを追い、現金輸送車をクルーと追跡（射撃不要、勝手に木に激突する）",
+       "車両後部ドアに爆薬を設置して起爆",
+       "出てきた警備員は気絶させても放置してもよい",
+       "後部から現金袋を取り、ビリーについて行って完了"
+      ],
+      "tips_ja": "入手したバイクはガレージ保管やモーゼスでの登録が可能。",
+      "reward_ja": "$2,000"
+     },
+     {
+      "name": "Mall Rats",
+      "steps_ja": [
+       "（チャプター3）オーシャン・ビーチのMalibu裏でビリーと会う（単独のみ）",
+       "クルーとバイクで立体駐車場からモールに突入",
+       "ジュエリーのショーケースと奥の金庫を空にする（金庫は爆薬か、ビリーが店員を脅してコードを聞くのを待つ）",
+       "モールから脱出し、ビリーについて警察の追跡を振り切る"
+      ],
+      "tips_ja": "金庫コード4207という報告があるが要確認。",
+      "reward_ja": "$12,000"
+     },
+     {
+      "name": "The Impaler",
+      "steps_ja": [
+       "（チャプター3）アンブロシアの警察押収所へ",
+       "白黒のPolice Impalerを盗む",
+       "手配度を消す（方法は自由、車は壊さない）",
+       "受け渡し地点のトンネルに置いて完了"
+      ],
+      "tips_ja": "",
+      "reward_ja": "記載なし（無報酬とするガイドあり）"
+     },
+     {
+      "name": "Hometown Heroes",
+      "steps_ja": [
+       "前4件完了後にマップに表示、マッド・クラブで開始"
+      ],
+      "tips_ja": "",
+      "reward_ja": "$10,000＋トロフィー『The Lone Rider』"
+     }
+    ],
+    "strand_reward_ja": "合計最大$26,500（$24,000超とするガイドも）、トロフィー『The Lone Rider』",
+    "note_ja": "Mall Rats以降はチャプター3。Billy系がS&Fトロフィーに数えられるかで食い違い（Bloxodes等は対象外、PowerPyxはHometown Heroesを対象に記載）。"
+   },
+   {
+    "giver": "Bret Vogel",
+    "giver_ja": "ブレット・ヴォーゲル",
+    "chapter": "Chapter 2",
+    "start_ja": "チャプター2『Coffee Break』後、『Prepare for Vice City』用に$15,000を貯めている時期にブレットからメール。ジェイソン単独のみ（ルシア不可）。",
+    "missable_ja": "",
+    "missions": [
+     {
+      "name": "Veteran Hunted (Meet Bret)",
+      "steps_ja": [
+       "ブレットのトラックに乗る",
+       "Focusで動物の足跡を追う",
+       "スナイパーライフルか双眼鏡を構えてシカを観察",
+       "狩猟ライフルでシカを撃つ",
+       "死骸を拾ってブレットのトラックの荷台に積む（積むまで先に進まない）",
+       "キャビンへ戻り、処理場で降ろす"
+      ],
+      "tips_ja": "頭か心臓に一発で仕留めると死骸が最高品質。事前にライフル購入は不要。ライフルを失くしたらAmmu-Nationの武器ロッカーを確認。",
+      "reward_ja": "BuckMeで$500＋固有ライフル『Killtelligence SM-69』"
+     },
+     {
+      "name": "Bret's Hunting Decks",
+      "steps_ja": [],
+      "tips_ja": "全15件の『Target Decks』として扱われ、全件100%達成に必要。",
+      "reward_ja": ""
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "2つ目の名称は『Hunting Decks』（GTABase）と『Target Decks』（他ガイド）で揺れ。詳細手順は未掲載。"
+   },
+   {
+    "giver": "Moses",
+    "giver_ja": "モーゼス",
+    "chapter": "Chapter 2",
+    "start_ja": "ルシアのストーリー『Moses』（ポート・ゲルホーンのガレージ、Slim Jim入手）→『Daily Driver』の後に解放。",
+    "missable_ja": "",
+    "missions": [
+     {
+      "name": "Steal Vehicles for Moses",
+      "steps_ja": [
+       "モーゼスから指定車両の場所が送られる",
+       "Declasse Yosemite 1500 → Karin Futo → Annis Hellion → BF Bandito → Declasse Vamos → Western Nightblade の順に盗む（最初の数台を納品すると次が届く）",
+       "ポート・ゲルホーンのモーゼスの店へ納品"
+      ],
+      "tips_ja": "車両状態が良いほどボーナス。アラーム付きの車は受け取らない（本編情報）。",
+      "reward_ja": "車種ごとの報酬＋状態ボーナス（Yosemite 1500は$3,350）"
+     },
+     {
+      "name": "Collect Moses' Gift",
+      "steps_ja": [
+       "全車両納品後、モーゼスから店に来るようメール",
+       "メインガレージ隣の小さいガレージにある車を受け取る"
+      ],
+      "tips_ja": "売却も登録して保持も可能。",
+      "reward_ja": "固有車『Street Racer Moses' Sultan』"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "本編Mosesのミッション番号はガイドごとに27〜35でバラバラ。"
+   },
+   {
+    "giver": "Yago",
+    "giver_ja": "ヤーゴ",
+    "chapter": "Chapter 3",
+    "start_ja": "ストーリー『Dealer's Choice』完了後、マヌエルからメールでグループチャットに追加され、バイスシティ・サルトンのレースがマーク。ジェイソン。",
+    "missable_ja": "『Race Against Yago』のみ取り逃しあり（招待の砂時計が切れると消える）。ストランド自体は完了可能。",
+    "missions": [
+     {
+      "name": "Join a Street Race",
+      "steps_ja": [
+       "Dealer's Choice クリア後、マヌエルからのテキストを待つ",
+       "Salton（ヴァイスシティ）のマーカーへ向かう",
+       "使用する車両を選ぶ",
+       "レースを走り切る（スタート時にヤゴが登場）",
+       "レース後にヤゴと会話して終了"
+      ],
+      "tips_ja": "Hit 'n' Run VCのストリートレース入門ミッション。ヤゴ関連の続編はゲーム内で数日空いてから届く。100%に必要。",
+      "reward_ja": "順位で変動（1位で$3,000／PowerPyx）"
+     },
+     {
+      "name": "Bumper to Bumper",
+      "steps_ja": [
+       "リトル・キューバにあるヤゴのレストランのマーカーへ（ロックされている時はヤゴ不在。寝て夕方〜夜に再訪）",
+       "ヤゴと一緒にモッドショップへ行く",
+       "Pro Buildsから「Custom Street Racing Build」を装着し、Performance > Boost > Nitrous Boostを入れる（費用はヤゴ持ち）",
+       "ショップを出てレースクルーのところへ行く",
+       "ヤゴについて行きレースを完走",
+       "レース後に警察が来るので手配を振り切る",
+       "ヤゴとの合流地点（最初のレースと同じ場所）へ向かって終了"
+      ],
+      "tips_ja": "改造費は無料。警察から逃げ切って合流するまでがミッション。",
+      "reward_ja": "$500（1位ボーナスではなく完了報酬／The Click）"
+     },
+     {
+      "name": "Race Against Yago",
+      "steps_ja": [
+       "Bumper to Bumper後、数日でヤーゴからメール",
+       "サルトンのミートでサンティアゴに話しかけ、2番目の選択肢『Freeway Run』を選ぶ",
+       "車をレンタルしてレース",
+       "チェックポイントを通過してゴール（1位でなくても完了）"
+      ],
+      "tips_ja": "砂時計付きの期限ミッションなので出たら最優先で。",
+      "reward_ja": "1位$3,800"
+     },
+     {
+      "name": "Brother to Brother",
+      "steps_ja": [
+       "ヤゴからの援護要請を受ける",
+       "取引場所まで運転し駐車",
+       "ヤゴについて行き、マヌエルの案内でガーディア兄弟（Guardia Brother）との取引へ",
+       "ヤゴが相手を射殺→銃撃戦になるので敵を倒す",
+       "ヤゴが撃った男の位置にあるバッグを拾う",
+       "車に戻りヤゴを追う（レースではなく追跡）",
+       "ヤゴの車が横転・爆発（スクリプト。救出は不可）",
+       "ヤゴのところへ向かい終了"
+      ],
+      "tips_ja": "ヤゴは選択に関係なく死亡する（GTABase／The Click）。報酬車両はガレージ保管かPay 'n' Sprayで売却可能。",
+      "reward_ja": "現金なし。ヤゴの車を入手可能。Strangers & Freaksトロフィーのカウント対象"
+     }
+    ],
+    "strand_reward_ja": "S&Fトロフィー対象",
+    "note_ja": "チャプター1・2の範囲外（PowerPyx/GTABaseはチャプター3）。参考として収録。"
+   },
+   {
+    "giver": "Andy",
+    "giver_ja": "アンディ",
+    "chapter": "Chapter 3",
+    "start_ja": "ルシア操作時のチャプター3（主に「Mami Knows Best」「Car Service」後）にアンディから電話とテキストで新居の住所（Belville）が届く。その住所へ行くと開始。ルシア専用。",
+    "missable_ja": "なし（取り逃し記載なし）",
+    "missions": [
+     {
+      "name": "Climbing the Cellerichain（パート1〜3）",
+      "steps_ja": [
+       "ルシアでベルビル（Belville）のアンディの新居へ",
+       "配達を受け取り指定地点へ届ける（1件目はWaning Sands）",
+       "アンディの家に戻る",
+       "同名ミッションを計3回繰り返す（最後の配達先はAmbrosia）"
+      ],
+      "tips_ja": "3つまとめて運ぶのではなく1件ずつ別々の受け取り・配達。100%に必要。",
+      "reward_ja": "Pure Manifestick＋Cellerica Cap（ウェルカムパッケージ／PowerPyx）。GTABaseは『2アンロック』とのみ記載"
+     },
+     {
+      "name": "Pay the Cellerica Fee（入会金の支払い）",
+      "steps_ja": [
+       "Climbing the Cellerichain完了後、ルシアでアンディからの電話を待つ",
+       "マップのStoryリストに目的地なしで出現",
+       "スマホのBuckMeアプリを開き、アンディに$5,000を送金して完了"
+      ],
+      "tips_ja": "家族の貯金（Family Savings）とは別の所持金から払う必要がある可能性あり（1ガイドのみ）。",
+      "reward_ja": "なし（$5,000支出）"
+     },
+     {
+      "name": "Peach!（Cellerica入会儀式）",
+      "steps_ja": [
+       "送金後しばらく待つと発生。ベルビルのCellerica施設へ",
+       "アンディについて行く",
+       "ヨガマットの先の白いドアへ。更衣室のボックスで着替える",
+       "入会儀式に参加（拒否・挑発でも完了は可能）",
+       "セシリア（Cecilia）の屋敷へ車（ゴルフカート）で移動し中へ",
+       "ソファに座る",
+       "アンディのところへ戻って終了"
+      ],
+      "tips_ja": "進行に必要なのはベンチ、服のボックス、屋敷のソファ、アンディへの帰還（The Click）。",
+      "reward_ja": ""
+     },
+     {
+      "name": "Read the Label（Cellericaのバン回収）",
+      "steps_ja": [
+       "Peach!後、ルシアで遊び続けるとセシリアから連絡（時間がかかることあり）",
+       "ヴァイスシティ北部の指定地点へ",
+       "行方不明のバンの周りにいるジャンキー2人を気絶させる",
+       "バンに乗り、ベルビルの倉庫の黄色い駐車枠に停める"
+      ],
+      "tips_ja": "ルシア専用。",
+      "reward_ja": "$1,800（BuckMe）"
+     },
+     {
+      "name": "Puff Puff Pass（最終）",
+      "steps_ja": [
+       "Read the Label後、セシリアから連絡を待つ",
+       "ベルビルのPaper Boys倉庫へ",
+       "フェリックスが製造ラインを案内（製品にクラックが含まれていると判明）",
+       "カルト信者の襲撃からアンディを守る",
+       "倉庫から脱出",
+       "セシリアの屋敷へ向かい対決"
+      ],
+      "tips_ja": "ルシア専用。100%に必要。",
+      "reward_ja": "$10,000（PowerPyxのみ）＋トロフィー「Road to Rehabilitation」（ブロンズ）"
+     }
+    ],
+    "strand_reward_ja": "トロフィー「Road to Rehabilitation」",
+    "note_ja": "アンディのストランドがStrangers & Freaksトロフィーにカウントされるかは情報が矛盾（カウントする／しない両方の記載）。"
+   },
+   {
+    "giver": "Halifax (Benedict Halifax)",
+    "giver_ja": "ハリファックス（ベネディクト・ハリファックス）",
+    "chapter": "Chapter 3",
+    "start_ja": "独立したストレンジャーではなく、チャプター3のメイン「Dubious Provenance」（3部構成）内のオプション部分。パート1で骨董店のエヴリン（Evelyn）が像の鑑定を断り、同僚のハリファックスが非公式鑑定を申し出る。",
+    "missable_ja": "パート2・3は取り逃し可能。像を渡さなかった場合の『後でハリファックスに電話して像を渡す』オプション目標はチャプター3終了時に消える（1ソース）。",
+    "missions": [
+     {
+      "name": "Dubious Provenance パート1（像を渡す）",
+      "steps_ja": [
+       "ハリファックスに像を渡す（受け入れ）と担保として腕時計をもらえる",
+       "断った場合も後で電話して像を渡せる"
+      ],
+      "tips_ja": "腕時計はワードローブのAccessories > Watchesで装備可能。",
+      "reward_ja": "腕時計 Crowex Octane「Bobby Ambrose」"
+     },
+     {
+      "name": "Dubious Provenance パート2（店とモーテル）",
+      "steps_ja": [
+       "像を渡した後ハリファックスと連絡が取れなくなると解禁",
+       "店に戻り机の引き出しから像を回収",
+       "ハリファックスを信用するか選ぶ（パート3へ進むには信用する必要あり）"
+      ],
+      "tips_ja": "",
+      "reward_ja": ""
+     },
+     {
+      "name": "Dubious Provenance パート3（追跡）",
+      "steps_ja": [
+       "エヴリンから北西エリアの家の住所が電話で届く",
+       "ハリファックスを水上バイク・ボート・徒歩・バイクで追跡",
+       "最後に撃つか見逃すか選ぶ（どちらでも可）"
+      ],
+      "tips_ja": "パート2・3をスキップしてもストーリーは進むが追加報酬を失う。",
+      "reward_ja": "約$2,500相当の宝飾品と現金（終点のコンテナで回収）"
+     }
+    ],
+    "strand_reward_ja": "腕時計＋約$2,500",
+    "note_ja": "『像の後のハリファックスの頼み事』という独立ミッションは見つからず、メインミッション内のオプションとして記載。ミッション番号はソースで46番/48番と食い違い。"
+   },
+   {
+    "giver": "Randy",
+    "giver_ja": "ランディ",
+    "chapter": "Chapter 3",
+    "start_ja": "チャプター3のメイン「Clonin' Keys, Makin' G's」（Crosstown Traffic後にランディから連絡、オーシャンビーチのHathaway Apartments駐車場へ。ジェイソン・ルシアどちらでも可）でキークローナーとウィッシュリストを入手した後に解禁。",
+    "missable_ja": "なし（ストーリー終了後も継続可能）",
+    "missions": [
+     {
+      "name": "Randy's Wish List（高級車納車）",
+      "steps_ja": [
+       "ミッション開始時にキークローナーが自動付与（スマホの設定からkey_cloner_v1.6.9をインストール）",
+       "街中を走っている、またはランディがマークした場所に駐車されている高級車を探す",
+       "WAiNKアプリで車をスキャン（または手入力）し、リスト対象なら納車プロンプトが出る",
+       "運転席ドアの鍵をスティック操作でクローンして盗む",
+       "Advanced Tracker搭載車は減速すると自動通報されるので走り続ける",
+       "ヴァイスシティ西部の緑の『RK』マークのランディのガレージへ無傷で届ける"
+      ],
+      "tips_ja": "損傷で報酬が減額。完璧な状態で納車すること。台数は16〜18台と諸説あり。合計約$540,000〜$630,000の有限な稼ぎ。",
+      "reward_ja": "1台あたり$30,000以上（PowerPyx）／$35,000以上（GTABase・FandomWire）。最終でトロフィー「Supply & Demand」（ブロンズ）"
+     }
+    ],
+    "strand_reward_ja": "トロフィー「Supply & Demand」",
+    "note_ja": "ガレージ位置は『西部VCのRKガレージ』と『Balsero』で記載が食い違う。1台の報酬額もソースにより$15,000〜$20,000+ボーナス／$21,250+$10,000など差異あり。"
+   },
+   {
+    "giver": "Tyrone",
+    "giver_ja": "タイロン",
+    "chapter": "Chapter 3",
+    "start_ja": "チャプター3のメイン「Here, Kitty Kitty」クリア後に解禁。直後に1つ目のラボが割り当てられる。ジェイソン。",
+    "missable_ja": "なし",
+    "missions": [
+     {
+      "name": "Take Out Kitty Litter（キティ・リッター工場潰し）",
+      "steps_ja": [
+       "Here, Kitty Kitty後、最初のラボ（南中央ブロックのトレーラー。ピンクの煙と黄色いパイプ、外に見張り2人）へ",
+       "紫の捜索エリア内でピンクの煙が漏れる建物を探す",
+       "ラボを破壊する",
+       "タイロンやドゥーク（Dook）に頼むと次のラボの場所を教えてもらえる",
+       "進捗はマップのRobberies > Take Out Kitty Litterで確認"
+      ],
+      "tips_ja": "ラボは全14か所という記載あり（未確定）。",
+      "reward_ja": "1か所につき$2,000〜$2,500（BuckMe）"
+     },
+     {
+      "name": "Spin On This（最終）",
+      "steps_ja": [
+       "十分な数のラボを破壊すると解禁",
+       "タイロンの最後の頼み事として合成麻薬組織の本拠を潰す"
+      ],
+      "tips_ja": "",
+      "reward_ja": "$10,000＋トロフィー「Spin On This!」（ブロンズ）"
+     }
+    ],
+    "strand_reward_ja": "$10,000＋トロフィー",
+    "note_ja": "Strangers & Freaksトロフィーにはカウントされない（複数ソース）。『フェンス（盗品買取）業務』としてのタイロンのミッションは見つからず。"
+   },
+   {
+    "giver": "Yasmani",
+    "giver_ja": "ヤスマニ",
+    "chapter": "Chapter 3",
+    "start_ja": "チャプター3のメイン「Boobie Time」クリア後、ヤスマニから宝石店の仕事の連絡が来る。",
+    "missable_ja": "なし（記載なし）",
+    "missions": [
+     {
+      "name": "Yasmani's Jewelry Jobs（宝石店強盗）",
+      "steps_ja": [
+       "Boobie Time後にヤスマニから連絡",
+       "Casa de Empeño を襲いバッファロースカルのチェーンを金庫から奪う（金庫コード1680）",
+       "Richardson Jewelry を襲いダイヤの指輪を奪う（6815）",
+       "Donovan Banks & Co. を襲いアメジストのネックレスを奪う（0104）",
+       "3店舗分そろったらヤスマニの店に戻って売却し完了"
+      ],
+      "tips_ja": "金庫コードは1ソースのみの情報。スナップガン（裏口を静かに開けられる）が報酬として入手可能（最初の納品後か完了時かは諸説）。",
+      "reward_ja": "依頼品で$20,000＋他の盗品の売却額、スナップガン"
+     },
+     {
+      "name": "Yasmani's Payday Loans Jobs（ペイデイローン強盗）",
+      "steps_ja": [
+       "チャプター3「Credit Check（ラウルのクルーと会う）」でペイデイローン店強盗が解禁",
+       "ヤスマニのためにペイデイローン店を2件強盗する",
+       "マークされた紙幣はDye Pack Jammerがないと換金できない"
+      ],
+      "tips_ja": "店舗例：Quick Buck（Hamlet）$5,000〜15,000、Little Cubaの店$15,000〜25,000、Cash Flow（Kelly County）$2,000〜10,000。全7店。",
+      "reward_ja": "完了で警備輸送車のタレコミ（$10,000で購入）が解禁"
+     },
+     {
+      "name": "Tail the Security Van（警備輸送車を尾行）",
+      "steps_ja": [
+       "ヤスマニの依頼で警備輸送車を尾行し行き先を確認する",
+       "輸送車が銀行に停まるまで追う（一般的な手法）"
+      ],
+      "tips_ja": "詳細な手順・報酬は未公開（GTABase準備中）。",
+      "reward_ja": ""
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "GTABaseはJewelry Jobsをサイドミッション／Strangers & Freaks両方で分類、PowerPyxは53番目のメインミッション扱い。"
+   },
+   {
+    "giver": "Pilot Pete",
+    "giver_ja": "パイロット・ピート",
+    "chapter": "Chapter 4",
+    "start_ja": "チャプター4序盤、メイン「Pool Day」直後にピートからジェイソンに電話。Leonard CountyのSundown Private Airfieldへ。ジェイソン専用。",
+    "missable_ja": "なし（記載なし）",
+    "missions": [
+     {
+      "name": "The Last Mile: Passing the Torch",
+      "steps_ja": [
+       "Sundown Private Airfield（Leonard County）へ",
+       "格納庫の赤いドアから奥の部屋へ",
+       "机の上のピートのユニーク武器「Pete's KZ-59 Assault Rifle」を取る",
+       "金庫をコード3718で開けて中身を回収",
+       "格納庫の飛行機に乗る",
+       "マップの3つの投下地点上空でコカインの包みを投下",
+       "指定滑走路に着陸し格納庫まで地上走行して降りる"
+      ],
+      "tips_ja": "3718は固定コード。",
+      "reward_ja": "$12,000（BuckMe）＋Pete's KZ-59"
+     },
+     {
+      "name": "The Last Mile: Backseat Pilot",
+      "steps_ja": [
+       "Passing the Torch後、ゲーム内約半日でピートからテキスト",
+       "Kelly CountyのWild Hog Airfieldで飛行機を受け取る",
+       "サプライヤー近くに着陸",
+       "買い手に荷物を届ける（制限時間内）"
+      ],
+      "tips_ja": "荷物投下の基本ルーチンを覚えるミッション。",
+      "reward_ja": "$20,000（時間内に全荷物配達時）"
+     },
+     {
+      "name": "Pete's Deliveries: Southpoint Airfield",
+      "steps_ja": [
+       "Mariana CountyのSouthpoint Airfieldへ",
+       "サプライヤーの飛行場に着陸",
+       "7個の荷物を期限内に投下"
+      ],
+      "tips_ja": "Avery Allen & Co.と同時に出現、順不同。期限は20:00（The Click・eGamers）／08:00（PowerPyx）で食い違い。",
+      "reward_ja": "$20,000（全7個を時間内）"
+     },
+     {
+      "name": "Pete's Deliveries: Avery Allen & Co.",
+      "steps_ja": [
+       "Kelly County Airstripから開始",
+       "水上機でサプライヤー近くの水面に着水",
+       "7個を14:00までに投下"
+      ],
+      "tips_ja": "マップの赤い円に入ると手配度が上がるので避ける。",
+      "reward_ja": "$20,000"
+     },
+     {
+      "name": "Deliver Packages（Leonard County・最終）",
+      "steps_ja": [
+       "上記2件完了後にピートから連絡",
+       "7個を08:00までに投下"
+      ],
+      "tips_ja": "",
+      "reward_ja": "$20,000"
+     }
+    ],
+    "strand_reward_ja": "Strangers & Freaksトロフィーにカウント（PowerPyx他）",
+    "note_ja": "期限時刻はソース間で差あり、実機で時計を確認すること。"
+   },
+   {
+    "giver": "Eddie Acosta",
+    "giver_ja": "エディ・アコスタ",
+    "chapter": "Chapter 4",
+    "start_ja": "チャプター4のメイン「Pool Day」中、ホテルのバーでルシアの飲み物を買う際にエディと出会う。数日後エディからテキストでHeathcliff Heightsのパーティーに招待される。ジェイソン/ルシアどちらでも可（単独のみ）。",
+    "missable_ja": "",
+    "missions": [
+     {
+      "name": "Attend Eddie Acosta's Party",
+      "steps_ja": [
+       "招待テキスト後、Heathcliff Heightsへ（ジェイソンかルシア単独）",
+       "ロビーのエレベーターからエディが出てくる",
+       "エレベーター内で暗号資産投資の話を聞く",
+       "屋上に出るとエディに閉め出され、$50,000の『投資』を要求される",
+       "$50,000を払うか拒否するか選択"
+      ],
+      "tips_ja": "払っても見返りはないため拒否推奨（報酬面）。",
+      "reward_ja": "拒否：なし／支払い：-$50,000"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "Eddieは1ミッションのみ。Strangers & Freaksトロフィー対象外（PowerPyx/GTABase他言語版）。英語版GTABaseは100%必須と記載。"
+   },
+   {
+    "giver": "Andrea (Find Felipe)",
+    "giver_ja": "アンドレア（フェリペ探し）",
+    "chapter": "Chapter 4",
+    "start_ja": "チャプター4のメイン「Party Hard」後、Lummox Countyでアンドレアがフェリペの始末を依頼。ルシア/ジェイソン可。",
+    "missable_ja": "取り逃しあり：チャプター4「Power Play」開始で永久に不可（PowerPyx）。",
+    "missions": [
+     {
+      "name": "Bad Driver! (Find Felipe)",
+      "steps_ja": [
+       "Party Hard後、Millportのマークされたバーへ",
+       "店内の奥へ歩くとトイレからフェリペが出てくる",
+       "裏口から森へ逃げるフェリペを追う",
+       "捕まえたら殺すか見逃すか選ぶ"
+      ],
+      "tips_ja": "Power Play前に必ず済ませること。",
+      "reward_ja": "殺害：$20,000／見逃し：『Collect Felipe's Gift』解禁"
+     },
+     {
+      "name": "Collect Felipe's Gift",
+      "steps_ja": [
+       "フェリペを見逃すと後で本人から連絡",
+       "置いていった車両を回収しに行く"
+      ],
+      "tips_ja": "車種・場所は情報なし。",
+      "reward_ja": "フェリペの車両"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "Power PlayはPowerPyx上ルシア専用ミッション。"
+   },
+   {
+    "giver": "Shayna",
+    "giver_ja": "シェイナ",
+    "chapter": "Chapter 4",
+    "start_ja": "ルシア専用。チャプター4（GTABase上ストーリー順#102）。誰かがルシアに迎えを頼む電話（刑務所からのコレクトコール風の題名）で発生。",
+    "missable_ja": "時間制限あり・取り逃し可能（PowerPyx／GTABase）",
+    "missions": [
+     {
+      "name": "This Is a Free Call From… (Pick up Shayna)",
+      "steps_ja": [
+       "電話を受けたらルシアでシェイナを迎えに行く"
+      ],
+      "tips_ja": "詳細な手順は未公開（GTABase準備中）。シェイナはプロローグでハムレット刑務所の囚人として登場。",
+      "reward_ja": ""
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "GTABaseは『Attend Eddie Acosta's Partyの次の5番目』と記載しており分類が不明瞭。100%に必要。"
+   },
+   {
+    "giver": "Raul / bank jobs",
+    "giver_ja": "ラウル（銀行強盗）",
+    "chapter": "Chapter 3〜4",
+    "start_ja": "チャプター3「Credit Check（ラウルのクルーと会う）」で小規模銀行14行とペイデイローン店、Dye Pack Jammerが解禁。ラウルからTequestaのSinfrontera National Bankで会うよう連絡。",
+    "missable_ja": "なし",
+    "missions": [
+     {
+      "name": "That's Where The Money Is… (Wait at the Cafe)",
+      "steps_ja": [
+       "カフェで誰かが来るのを待つ",
+       "初めての大型金庫強盗の流れを体験（警備輸送車について入り、開いている金庫へ）"
+      ],
+      "tips_ja": "完了で大型銀行金庫8か所が解禁（各$65,000〜$205,000）。",
+      "reward_ja": "大型金庫強盗の解禁"
+     }
+    ],
+    "strand_reward_ja": "",
+    "note_ja": "解禁タイミングはチャプター4終盤（timesaver）／チャプター5（PowerPyxのフェンスページ）で食い違い。GTABaseはStrangers & Freaks扱い。"
+   },
+   {
+    "giver": "Gangs (Illegal Operations)",
+    "giver_ja": "ギャングの違法拠点",
+    "chapter": "いつでも",
+    "start_ja": "マップのRobberiesでIllegal Operationsを絞り込み表示。未訪問は『Robbery Opportunity』と表示。",
+    "missable_ja": "なし",
+    "missions": [
+     {
+      "name": "Illegal Operations強盗",
+      "steps_ja": [
+       "マップでIllegal Operationsを探す",
+       "各ギャングの拠点を強盗",
+       "進捗はProgressメニューのGangsタブで確認"
+      ],
+      "tips_ja": "9ギャング・計39拠点。チート使用中はトロフィー無効。チャプター1終了時に所持金がリセットされる。",
+      "reward_ja": "9ギャングすべてで1つずつ強盗でトロフィー「Pest Control」"
+     }
+    ],
+    "strand_reward_ja": "トロフィー「Pest Control」",
+    "note_ja": ""
+   }
+  ],
+  "sources": [
+   {
+    "title": "PowerPyx - GTA 6 All Strangers & Freaks Side Missions",
+    "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   },
+   {
+    "title": "Push Square - Get Shirley's Rum",
+    "url": "https://www.pushsquare.com/guides/gta-6-get-shirleys-rum-walkthrough"
+   },
+   {
+    "title": "Push Square - Steal the Scooter",
+    "url": "https://www.pushsquare.com/guides/gta-6-steal-the-scooter-walkthrough"
+   },
+   {
+    "title": "GTABase - Get Shirley's Rum",
+    "url": "https://www.gtabase.com/gta-6/missions/get-shirleys-rum"
+   },
+   {
+    "title": "GTABase - Steal the Scooter",
+    "url": "https://www.gtabase.com/gta-6/missions/steal-the-scooter"
+   },
+   {
+    "title": "Shacknews - Rum for Shirley",
+    "url": "https://www.shacknews.com/article/151404/how-to-get-the-rum-for-shirley-in-gta-6"
+   },
+   {
+    "title": "PowerPyx - Search for the Skunk Ape",
+    "url": "https://www.powerpyx.com/?p=372181"
+   },
+   {
+    "title": "PowerPyx - Search for Tree Effigies",
+    "url": "https://www.powerpyx.com/?p=372182"
+   },
+   {
+    "title": "PowerPyx - Help Kirk Find Mr. Mangrove",
+    "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove/"
+   },
+   {
+    "title": "PowerPyx - Catch A Bigger Fish",
+    "url": "https://www.powerpyx.com/?p=375539"
+   },
+   {
+    "title": "PowerPyx - Island Dreams",
+    "url": "https://www.powerpyx.com/?p=369728"
+   },
+   {
+    "title": "games.gg - Treasure locations / dive sites",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-treasure-locations-shipwreck-dive-sites/"
+   },
+   {
+    "title": "PowerPyx - Check Out McKittrick Farm",
+    "url": "https://www.powerpyx.com/?p=369765"
+   },
+   {
+    "title": "PowerPyx - Collect Chemicals for Kyle",
+    "url": "https://www.powerpyx.com/?p=369769"
+   },
+   {
+    "title": "PowerPyx - Buddy?",
+    "url": "https://www.powerpyx.com/?p=369792"
+   },
+   {
+    "title": "PowerPyx - Thrillbillies",
+    "url": "https://www.powerpyx.com/?p=369773"
+   },
+   {
+    "title": "PowerPyx - Twist Wrist Smash Grab",
+    "url": "https://www.powerpyx.com/?p=369774"
+   },
+   {
+    "title": "Leonida Hub - Billy missions",
+    "url": "https://leonidahub.org/en/news/billy-s-missions-in-gta-6-thrillbillies-twist-wrist-mall-rats-the-impaler-and-hometown-heroes-step-by-step-and-rewards"
+   },
+   {
+    "title": "PowerPyx - Veteran Hunted",
+    "url": "https://www.powerpyx.com/?p=369779"
+   },
+   {
+    "title": "PowerPyx - Steal Vehicles for Moses",
+    "url": "https://www.powerpyx.com/?p=373053"
+   },
+   {
+    "title": "PowerPyx - Collect Moses' Gift",
+    "url": "https://www.powerpyx.com/?p=373056"
+   },
+   {
+    "title": "PowerPyx - Race Against Yago",
+    "url": "https://www.powerpyx.com/?p=369805"
+   },
+   {
+    "title": "pro-gamer.gg - Yago all 4 missions",
+    "url": "https://pro-gamer.gg/gta-6-yago-yiminiz-street-racer-walkthrough-missions-free-annis-90-elegy-guide/"
+   },
+   {
+    "title": "GTABase - This Is a Free Call From",
+    "url": "https://www.gtabase.com/gta-6/strangers/this-is-a-free-call-from"
+   },
+   {
+    "title": "Bloxodes - Strangers and Freaks",
+    "url": "https://bloxodes.com/wiki/gta-6/strangers-and-freaks"
+   },
+   {
+    "title": "egamers - Every giver and all 32 side quests",
+    "url": "https://egamers.io/gta-6-strangers-and-freaks-guide-every-giver-and-all-32-side-quests/"
+   },
+   {
+    "title": "VGC - Clean Up After Donnie",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-clean-up-after-donnie-mission-walkthrough/"
+   },
+   {
+    "title": "PowerPyx GTA 6 Full Walkthrough",
+    "url": "https://www.powerpyx.com/?p=367985"
+   },
+   {
+    "title": "PowerPyx Strangers & Freaks",
+    "url": "https://www.powerpyx.com/?p=374431"
+   },
+   {
+    "title": "PowerPyx Join a Street Race",
+    "url": "https://www.powerpyx.com/?p=369787"
+   },
+   {
+    "title": "PowerPyx Bumper to Bumper",
+    "url": "https://www.powerpyx.com/?p=369795"
+   },
+   {
+    "title": "PowerPyx Brother to Brother",
+    "url": "https://www.powerpyx.com/?p=369814"
+   },
+   {
+    "title": "TheClick Yago missions",
+    "url": "https://www.theclick.gg/?p=119784"
+   },
+   {
+    "title": "GTABase Strangers list",
+    "url": "https://www.gtabase.com/side-missions/gta-6/strangers/"
+   },
+   {
+    "title": "GTABase Race Against Yago",
+    "url": "https://www.gtabase.com/gta-6/strangers/race-against-yago"
+   },
+   {
+    "title": "GTABase Climbing the Cellerichain",
+    "url": "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain"
+   },
+   {
+    "title": "GTABase Pay the Cellerica Fee",
+    "url": "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee"
+   },
+   {
+    "title": "GTABase Read the Label",
+    "url": "https://www.gtabase.com/gta-6/strangers/read-the-label"
+   },
+   {
+    "title": "GTABase Puff Puff Pass",
+    "url": "https://www.gtabase.com/gta-6/strangers/puff-puff-pass"
+   },
+   {
+    "title": "PowerPyx Peach!",
+    "url": "https://www.powerpyx.com/?p=372472"
+   },
+   {
+    "title": "TheClick Peach!",
+    "url": "https://www.theclick.gg/?p=119782"
+   },
+   {
+    "title": "egamers Dubious Provenance",
+    "url": "https://egamers.io/?p=130196"
+   },
+   {
+    "title": "GTABase Dubious Provenance",
+    "url": "https://www.gtabase.com/gta-6/missions/dubious-provenance"
+   },
+   {
+    "title": "timesaver Randy Wish List",
+    "url": "https://timesaver.gg/tools/gta-6/money/randy-wish-list"
+   },
+   {
+    "title": "egamers Key Cloner / Randy",
+    "url": "https://egamers.io/gta-6-key-cloner-guide-stealing-supercars-for-randys-30000-payouts/"
+   },
+   {
+    "title": "GTABase Take Out Kitty Litter",
+    "url": "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter"
+   },
+   {
+    "title": "GTABase Spin On This",
+    "url": "https://www.gtabase.com/gta-6/strangers/spin-on-this"
+   },
+   {
+    "title": "GTABase Yasmani's Jewelry Jobs",
+    "url": "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs"
+   },
+   {
+    "title": "PowerPyx Yasmani's Jewelry Jobs",
+    "url": "https://www.powerpyx.com/?p=369794"
+   },
+   {
+    "title": "GTABase Tail the Security Van",
+    "url": "https://www.gtabase.com/gta-6/strangers/tail-the-security-van"
+   },
+   {
+    "title": "PowerPyx Passing the Torch",
+    "url": "https://www.powerpyx.com/?p=372374"
+   },
+   {
+    "title": "GTABase Passing the Torch",
+    "url": "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch"
+   },
+   {
+    "title": "GTABase Pete's Deliveries Southpoint",
+    "url": "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield"
+   },
+   {
+    "title": "egamers Pilot Pete",
+    "url": "https://egamers.io/?p=129831"
+   },
+   {
+    "title": "GTABase Eddie Acosta's Party",
+    "url": "https://www.gtabase.com/gta-6/strangers/attend-eddie-acostas-party"
+   },
+   {
+    "title": "PowerPyx Find Felipe",
+    "url": "https://www.powerpyx.com/?p=369829"
+   },
+   {
+    "title": "Bloxodes Bank Jobs",
+    "url": "https://bloxodes.com/wiki/gta-6/bank-jobs"
+   },
+   {
+    "title": "Bloxodes Robberies",
+    "url": "https://bloxodes.com/wiki/gta-6/robberies"
+   },
+   {
+    "title": "GTABase That's Where The Money Is",
+    "url": "https://www.gtabase.com/gta-6/strangers/thats-where-the-money-is"
+   },
+   {
+    "title": "KeenGamer Illegal operations / Pest Control",
+    "url": "https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/"
+   },
+   {
+    "title": "GameWith サブミッション一覧",
+    "url": "https://gamewith.jp/gta6/588325"
+   },
+   {
+    "title": "alcasthq Strangers by chapter",
+    "url": "https://alcasthq.com/?p=87611"
+   }
+  ]
  }
 };

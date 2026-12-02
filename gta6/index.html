@@ -86,6 +86,11 @@ th{font-size:13px;color:var(--muted)}
 .strand summary input{width:20px;height:20px;accent-color:var(--sea);margin:0 0 0 auto;flex:none}
 .steps{margin:8px 0 4px;padding-left:1.4em;display:grid;gap:4px;font-size:15px}
 .meta2{font-size:14.5px;display:grid;gap:3px;margin-top:6px}
+.pin{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:40px;line-height:1;letter-spacing:.08em;color:var(--sea);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.codegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.codecard{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.codecard .top2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.codecard p{font-size:14.5px}
 .src li{margin-bottom:4px;overflow-wrap:anywhere;font-size:14.5px}
 .empty{color:var(--muted);padding:30px 0}
 mark{background:color-mix(in srgb,var(--pink) 35%,transparent);color:inherit;border-radius:3px}
@@ -96,7 +101,7 @@ footer{color:var(--muted);font-size:13px;padding-block:20px 40px;border-top:1px 
 
 <header class="band"><div class="wrap top">
   <div><h1>Leonida 攻略ノート</h1><p class="sub" id="sub">GTA6（グランド・セフト・オートVI）非公式まとめ・Web と X の情報を集約</p></div>
-  <label class="search"><input id="q" type="search" placeholder="ミッション・チート・技を検索" autocomplete="off"></label>
+  <label class="search"><input id="q" type="search" placeholder="ミッション・暗証番号・技を検索" autocomplete="off"></label>
 </div></header>
 
 <div class="hero" aria-label="ストーリー進行マップ"><svg id="map"></svg>
@@ -124,10 +129,11 @@ let got = store.get('miss', {});
 let sdone = store.get('side', {});
 let spoil = false;
 let cheatCat = 'すべて';
+let codeCat = 'すべて';
 let q = '';
 
 const TABS = [
-  ['story','ストーリー'],['missables','取り逃し'],['side','頼み事'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
+  ['story','ストーリー'],['missables','取り逃し'],['side','頼み事'],['codes','暗証番号'],['money','お金稼ぎ'],['cheats','チート'],['tips','初心者Tips'],
   ['world','収集・遊び'],['map','地域'],['social','X・コミュニティ'],['sources','出典']
 ];
 const hashTab = () => { const h = location.hash.slice(1); return TABS.some(t => t[0] === h) ? h : 'story' };
@@ -283,6 +289,23 @@ side(){
   if(!any) h += `<p class="empty">「${esc(q)}」に一致する頼み事はありません。</p>`;
   return h + srcList(S.sources);
 },
+codes(){
+  const C = D.codes || {};
+  const all = C.codes || [];
+  if(!all.length) return '<p class="empty">暗証番号のデータはまだありません。</p>';
+  const cats = ['すべて', ...new Set(all.map(c => c.type).filter(Boolean))];
+  const conf = c => c==='高'?'ok':c==='低'?'hi':'';
+  const list = all.filter(c => (codeCat==='すべて' || c.type===codeCat) && match(c.place, c.place_ja, c.area, c.code, c.context_ja, c.hint_ja, c.reward_ja, c.note_ja))
+    .sort((a,b) => String(a.place_ja||a.place).localeCompare(String(b.place_ja||b.place), 'ja'));
+  let h = `<p class="lead">金庫・扉・ガレージの暗証番号です（${all.length}件）。上の検索欄に場所名や番号を入れると絞り込めます。</p>`;
+  if(C.note_ja) h += `<div class="note">${esc(C.note_ja)}</div>`;
+  h += `<div class="filters">${cats.map(c => `<button data-ccat="${esc(c)}" aria-pressed="${c===codeCat}">${esc(c)}</button>`).join('')}</div>`;
+  h += list.length ? `<div class="codegrid">${list.map(c => `<div class="codecard"><div class="top2"><div><h3>${hl(c.place_ja || c.place)}</h3><span class="hold">${hl(c.place)}${c.area ? ' ・ '+hl(c.area) : ''}</span></div><span class="tag ${conf(c.confidence)}">確度 ${esc(c.confidence||'中')}</span></div>
+    <div class="pin">${hl(c.code)}</div>
+    <div class="tags"><span class="tag">${esc(c.type||'')}</span></div>
+    ${c.context_ja ? `<p>${hl(c.context_ja)}</p>` : ''}${c.hint_ja ? `<p><b>ヒントの場所</b>  ${hl(c.hint_ja)}</p>` : ''}${c.reward_ja ? `<p><b>中身</b>  ${hl(c.reward_ja)}</p>` : ''}${c.note_ja ? `<p class="hold">${hl(c.note_ja)}</p>` : ''}</div>`).join('')}</div>` : `<p class="empty">一致する暗証番号はありません。</p>`;
+  return h + srcList(C.sources);
+},
 money(){
   const T = D.tips || {};
   const ms = (T.money_methods||[]).filter(m => match(m.name_ja, m.how_ja, m.chapter_ja, m.payout_ja));
@@ -360,7 +383,7 @@ social(){
   return h + srcList(S.sources);
 },
 sources(){
-  const groups = [['ストーリー', D.missions?.sources],['頼み事', D.side?.sources],['取り逃し', D.missables?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
+  const groups = [['ストーリー', D.missions?.sources],['暗証番号', D.codes?.sources],['頼み事', D.side?.sources],['取り逃し', D.missables?.sources],['チート', D.cheats?.sources],['Tips・お金', D.tips?.sources],['収集・地域', D.world?.sources],['X・コミュニティ', D.social?.sources]];
   return `<p class="lead">このアプリの内容はすべて以下の公開ページを要約したものです。詳しくは各ページを確認してください。</p>` +
     groups.filter(g => g[1]?.length).map(g => `<section class="sec"><h2>${g[0]}</h2><ul class="src">${g[1].map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join('')}</ul></section>`).join('');
 }
@@ -376,6 +399,7 @@ function go(t){ tab = t; try{ history.replaceState(null, '', '#'+t) }catch(e){ l
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-tab]'); if(t){ go(t.dataset.tab); return }
   const c = e.target.closest('[data-cat]'); if(c){ cheatCat = c.dataset.cat; render(); return }
+  const cc = e.target.closest('[data-ccat]'); if(cc){ codeCat = cc.dataset.ccat; render(); return }
   if(e.target.id === 'spo'){ spoil = !spoil; render(); return }
   if(e.target.id === 'rst'){
     if(e.target.dataset.arm){ done = {}; store.set('done', done); render(); }

@@ -30,5 +30,8 @@ for st in side["strands"]:
 side["strands"] = [s for s in merged.values() if any(m.get("steps_ja") for m in s.get("missions", []))]
 seen = set(); side["sources"] = [s for s in side["sources"] if not (s["url"] in seen or seen.add(s["url"]))]
 data["side"] = side
+cf = src / "codes.json"
+if cf.exists():
+    data["codes"] = json.loads(cf.read_text())
 out.write_text("window.GTA6 = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
 print("wrote", out, out.stat().st_size, "bytes")

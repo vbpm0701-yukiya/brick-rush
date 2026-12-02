@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>Sunrise RV Park 略図</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* VOICE everyday — a field sketch from the Leonida 攻略ノート
+   IDEA hand-drawn site plan pinned in a notebook
+   PICTURE top-down plan: lake, RV lots, south dock, the bait shack with the coke and safe
+   COLOUR sand ground, swamp green land, teal water, coral pins
+   TYPE Big Shoulders Display + Noto Sans JP
+   LAYOUT title, plan full width, legend list under it */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#0c1a22);--panel:light-dark(#fff,#12262f);--ink:light-dark(#18232a,#eef3f2);--muted:light-dark(#5b6870,#9fb3b6);--rule:light-dark(#e6dccb,#24414b);--land:light-dark(#c9d8a8,#2d4a35);--land2:light-dark(#b3c78e,#264030);--water:light-dark(#5fb8c2,#1d6f78);--road:light-dark(#e9dfcb,#5a5548);--sea:light-dark(#0a8f8a,#2cc9c0);--sun:light-dark(#e8452a,#ff6b4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font-family:"Big Shoulders Display","Noto Sans JP",sans-serif;font-weight:900;font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0}
+.sub{color:var(--muted);font-size:14.5px;margin:6px 0 0}
+header{padding-block:22px 14px}
+.fig{position:relative;height:clamp(360px,62vw,560px);border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--water)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--panel);stroke-width:4px;fill:var(--ink);font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;padding-block:18px 10px}
+.item{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start;align-content:start}
+.dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:14px}
+.item h2{font-size:16px;margin:2px 0 0}
+.item p{margin:0;grid-column:2;font-size:14.5px}
+.code{font-family:"Big Shoulders Display",sans-serif;font-size:32px;color:var(--sea);letter-spacing:.06em}
+.note{color:var(--muted);font-size:13.5px;padding-block:6px 36px}
+a{color:var(--sea)}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1>Sunrise RV Park 略図</h1>
+  <p class="sub">グラスリバーズ、コットンマウス湖の北。キングフィッシャーズの拠点。白い粉（コカイン）と金庫は南の桟橋の小屋にあります。</p>
+</div></header>
+
+<div class="band"><div class="wrap">
+  <div class="fig" id="fig" role="img" aria-label="Sunrise RV Park の略図。北にRV区画、南の桟橋にLive Bait & Tackleの小屋があり、そこにコカインと金庫がある。南は湖。"><svg id="map"></svg></div>
+
+  <div class="legend">
+    <div class="item"><span class="dot" style="background:var(--sun)">1</span><h2>白い粉（コカイン）</h2><p>南の桟橋の「Live Bait &amp; Tackle」の看板がある小屋。カウンターやテーブルの上、はかりの横。6包、1包800ドル（計4,800ドルの記録）。故買屋（例：Brian）で売る。</p></div>
+    <div class="item"><span class="dot" style="background:var(--sea)">2</span><h2>大金庫</h2><p><span class="code">6769</span><br>同じ小屋の中。番号は事務所のメモ帳に丸で囲んである。</p></div>
+    <div class="item"><span class="dot" style="background:#6b5b95">3</span><h2>RV区画（キャンプ場）</h2><p>敵が多い。拠点全体の稼ぎは約1万700〜1万5,500ドル（最大1万7,900ドルとする記事も）。</p></div>
+  </div>
+
+  <p class="note">これは攻略記事の文章をもとに描いた略図です。建物の数・形・位置関係は実際のゲーム画面と違います。正確な位置は <a href="https://www.gtabase.com/gta-6/map/?feature=gang-operation" target="_blank" rel="noopener">GTABase のインタラクティブマップ</a> などで確認してください。<br>出典：<a href="https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-sunrise-rv-park-robbery" target="_blank" rel="noopener">Mobalytics</a> ・ <a href="https://space4games.com/en/games-en/gta-6-sunrise-rv-park-kingfishers-raid-guide/" target="_blank" rel="noopener">Space4Games</a> ・ <a href="https://games.gg/grand-theft-auto-vi/guides/how-to-complete-sunrise-rv-park-illegal-operation/" target="_blank" rel="noopener">games.gg</a> ・ <a href="https://www.gta6heists.com/robberies/sunrise-rv-park" target="_blank" rel="noopener">GTA6Heists</a> ・ <a href="https://gamerhour.net/locations/gta-6-all-valuable-items-in-sunrise-rv-park-locations/" target="_blank" rel="noopener">GamerHour</a></p>
+</div></div>
+
+<script>
+{
+const svg = document.getElementById('map');
+function draw(){
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if(!W) return;
+  const narrow = W < 520, fs = narrow ? 13 : 14;
+  const shore = H * 0.62;
+  // land with a wavy south shore
+  let land = `M0,0 L${W},0 L${W},${shore - 10} `;
+  for(let i = 10; i >= 0; i--){ const x = W*i/10; land += `L${x},${shore + Math.sin(i*1.7)*12} `; }
+  land += 'Z';
+  // seeded trees
+  let s = 7, trees = '';
+  const r = () => (s = s*16807 % 2147483647) / 2147483647;
+  for(let i = 0; i < 26; i++){
+    const x = r()*W, y = r()*H*0.18 + 8;
+    trees += `<circle cx="${x}" cy="${y}" r="${8 + r()*8}" fill="var(--land2)"/>`;
+  }
+  for(let i = 0; i < 10; i++){
+    const x = r() < .5 ? r()*W*0.12 : W - r()*W*0.12, y = H*0.2 + r()*H*0.35;
+    trees += `<circle cx="${x}" cy="${y}" r="${8 + r()*7}" fill="var(--land2)"/>`;
+  }
+  // RV lots
+  const lx = W*0.18, lw = W*0.64, ly = H*0.22, lh = H*0.24;
+  let rvs = '';
+  const cols = narrow ? 5 : 8;
+  for(let row = 0; row < 2; row++) for(let c = 0; c < cols; c++){
+    const x = lx + 14 + c*(lw-28)/cols, y = ly + 16 + row*(lh/2);
+    rvs += `<rect x="${x}" y="${y}" width="${(lw-28)/cols - 10}" height="${lh/2 - 30}" rx="5" fill="var(--panel)" stroke="var(--muted)" stroke-width="1.5"/>`;
+  }
+  // road from north into the lots, then to the dock
+  const dx = W*0.56;
+  const road = `M${W*0.5},0 L${W*0.5},${ly} M${lx},${ly + lh + 10} L${lx + lw},${ly + lh + 10} M${dx},${ly + lh + 10} L${dx},${shore - 4}`;
+  // dock and shack
+  const dockW = Math.max(26, W*0.05), dockL = H*0.2;
+  const shackW = Math.max(120, W*0.17), shackH = Math.max(92, H*0.17);
+  const sx = dx - shackW/2, sy = shore - shackH*0.55;
+  const dock = `<rect x="${dx - dockW/2}" y="${shore - 4}" width="${dockW}" height="${dockL}" fill="#a07850"/>`+
+    Array.from({length:6}, (_, i) => `<line x1="${dx - dockW/2}" x2="${dx + dockW/2}" y1="${shore + i*dockL/6}" y2="${shore + i*dockL/6}" stroke="#7a5a3a" stroke-width="2"/>`).join('');
+  const shack = `<rect x="${sx}" y="${sy}" width="${shackW}" height="${shackH}" rx="4" fill="#d9c7a3" stroke="#5a4630" stroke-width="2.5"/>`+
+    `<rect x="${sx + 6}" y="${sy + 6}" width="${shackW - 12}" height="${shackH*0.22}" fill="#5a4630"/>`+
+    `<text x="${dx}" y="${sy + 6 + shackH*0.22 - 5}" text-anchor="middle" font-size="11" style="fill:#fff;stroke:none">LIVE BAIT &amp; TACKLE</text>`;
+  const pin = (x, y, n, col) => `<g><path d="M${x},${y} c-12,-16 -14,-22 -14,-28 a14,14 0 1 1 28,0 c0,6 -2,12 -14,28z" fill="${col}" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y - 23}" text-anchor="middle" font-size="14" style="fill:#fff;stroke:none">${n}</text></g>`;
+  const p1x = sx + shackW*0.28, p2x = sx + shackW*0.72, py = sy + shackH - 6;
+  const lab = (x, y, t, a='start') => `<text x="${x}" y="${y}" font-size="${fs}" text-anchor="${a}">${t}</text>`;
+  const rightRoom = W - (sx + shackW) > 150;
+  svg.innerHTML =
+    `<path d="${land}" fill="var(--land)"/>` + trees +
+    `<path d="${road}" stroke="var(--road)" stroke-width="14" fill="none" stroke-linecap="round"/>` +
+    `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="10" fill="none" stroke="#6b5b95" stroke-width="2" stroke-dasharray="6 6"/>` + rvs +
+    dock + shack + pin(p1x, py, 1, getComputedStyle(document.body).getPropertyValue('--sun').trim() || '#e8452a') + pin(p2x, py, 2, '#0a8f8a') +
+    lab(lx, ly - 8, '3  RV区画（キャンプ場）') +
+    lab(W*0.5 + 12, 20, '↑ 入口の道') +
+    (rightRoom ? lab(sx + shackW + 12, sy + shackH*0.45, '1 白い粉  2 金庫 6769') : lab(dx, sy + shackH + dockL*0.45 + 10, '1 白い粉  2 金庫 6769', 'middle')) +
+    lab(W*0.06, H - 18, 'コットンマウス湖（南）') +
+    `<g transform="translate(${W - 34},${H - 46})"><circle r="16" fill="var(--panel)" stroke="var(--muted)"/><path d="M0,-11 L5,4 L0,1 L-5,4Z" fill="var(--ink)"/><text y="-20" text-anchor="middle" font-size="12">北</text></g>`;
+}
+const ro = new ResizeObserver(draw); ro.observe(svg);
+}
+</script>

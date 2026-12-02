@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>焦げトロス 略図</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* VOICE everyday — a field sketch from the Leonida 攻略ノート
+   IDEA hand-drawn street plan pinned in a notebook
+   PICTURE top-down city block: highway interchange north, NW 10th Ave, fire station, fenced trap house, the yellow SUV in the yard
+   COLOUR sand ground, asphalt grey, coral pin, yellow car
+   TYPE Big Shoulders Display + Noto Sans JP
+   LAYOUT title, plan full width, steps and facts under it */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#0c1a22);--panel:light-dark(#fff,#12262f);--ink:light-dark(#18232a,#eef3f2);--muted:light-dark(#5b6870,#9fb3b6);--rule:light-dark(#e6dccb,#24414b);--block:light-dark(#ece3d2,#1b3038);--lot:light-dark(#dccfb6,#24404a);--asph:light-dark(#8c9298,#3c4a52);--hwy:light-dark(#6d747b,#55636b);--sea:light-dark(#0a8f8a,#2cc9c0);--sun:light-dark(#e8452a,#ff6b4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font-family:"Big Shoulders Display","Noto Sans JP",sans-serif;font-weight:900;font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0}
+h2{font-size:18px;margin:0 0 8px}
+.sub{color:var(--muted);font-size:14.5px;margin:6px 0 0}
+header{padding-block:22px 14px}
+.fig{position:relative;height:clamp(380px,62vw,560px);border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--block)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--panel);stroke-width:4px;fill:var(--ink);font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;padding-block:18px 10px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-size:15px}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;font-size:15px}
+dt{color:var(--muted)}
+dd{margin:0}
+.big{font-family:"Big Shoulders Display",sans-serif;font-size:26px;color:var(--sea);line-height:1}
+.note{color:var(--muted);font-size:13.5px;padding-block:6px 36px}
+a{color:var(--sea)}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1>焦げトロスの場所</h1>
+  <p class="sub">Pegassi Charred Toros（黄色×マットブラックのウルス風SUV）。バイスシティ北部 La Perle、NW 10th Ave の麻薬の隠れ家（トラップハウス）の前庭に停まっています。</p>
+</div></header>
+
+<div class="band"><div class="wrap">
+  <div class="fig" role="img" aria-label="La Perle の略図。北に高速道路のインターチェンジと家畜置き場、その南の NW 10th Ave 沿いに消防署と柵で囲まれたトラップハウスが並び、トラップハウスの前庭に黄色い SUV がある。"><svg id="map"></svg></div>
+
+  <div class="cols">
+    <div class="card"><h2>手に入れる手順</h2><ol>
+      <li>バイスシティに入れるようになったら、地図で La Perle 北部へ向かう（Chapter 1 から可能とされる）。</li>
+      <li>高速道路のインターチェンジのすぐ南、消防署の隣にある、柵で囲まれた平屋の家を探す。</li>
+      <li>前庭に停まっている黄色の SUV に乗る。鍵はかかっておらず、キークローナー（鍵の複製道具）はいらない。</li>
+      <li>そのまま走り去れば OK。家のギャング（San4San）と戦う必要はない。</li>
+      <li>自分の車として残すなら、Moses で登録する。</li>
+    </ol></div>
+    <div class="card"><h2>車のデータ</h2><dl>
+      <dt>追跡装置</dt><dd>なし（盗んでも追われにくい）</dd>
+      <dt>鍵</dt><dd>かかっていない</dd>
+      <dt>登録料</dt><dd><span class="big">$8,950</span> 前後</dd>
+      <dt>注意</dt><dd>登録すると専用の名前と「GNG-5TA」ナンバーが普通のものに変わる</dd>
+      <dt>ついでに</dt><dd>家を襲えば中の貴重品や金庫も狙える（戦闘あり）</dd>
+    </dl></div>
+  </div>
+
+  <p class="note">これは攻略記事の文章をもとに描いた略図で、道の形や建物の数は実際とは違います。家の色も「黄色の平屋」「低い黄色の建物」など記事によって書き方が違います。正確な位置はゲーム内マップか <a href="https://gta6gps.com/map/places/pegassi-charred-toros" target="_blank" rel="noopener">GTA6 GPS の地図</a> で確認してください。<br>出典：<a href="https://beebom.com/gta-6-pegassi-toros/" target="_blank" rel="noopener">Beebom</a> ・ <a href="https://finalboss.io/gta-6-pegassi-charred-toros-location" target="_blank" rel="noopener">FinalBoss</a> ・ <a href="https://thebestmods.com/gta-6/urus-location/" target="_blank" rel="noopener">TheBestMods</a> ・ <a href="https://gta6gps.com/map/places/pegassi-charred-toros" target="_blank" rel="noopener">GTA6 GPS</a> ・ <a href="https://metaforge.app/gta-6/database/vehicles/pegassi-charred-toros" target="_blank" rel="noopener">Metaforge</a> ・ <a href="https://www.gta6zoom.com/en/vehicles/where-to-find-pegassi-charred-toros-in-gta-6/" target="_blank" rel="noopener">GTA6Zoom</a> ・ <a href="https://gta6.house/library/locations/la-perle-trap-house" target="_blank" rel="noopener">gta6.house</a> ・ <a href="https://www.gta-xtreme.com/en/gta-6-pegassi-toros-locations" target="_blank" rel="noopener">GTA-Xtreme</a></p>
+</div></div>
+
+<script>
+{
+const svg = document.getElementById('map');
+function draw(){
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if(!W) return;
+  const narrow = W < 520, fs = narrow ? 13 : 14;
+  const hwyY = H*0.16, aveY = H*0.62, aveW = 26;
+  const lab = (x, y, t, a='start', sz=fs) => `<text x="${x}" y="${y}" font-size="${sz}" text-anchor="${a}">${t}</text>`;
+  // highway with interchange loop
+  const hw = `<rect x="0" y="${hwyY-16}" width="${W}" height="32" fill="var(--hwy)"/>`+
+    `<line x1="0" x2="${W}" y1="${hwyY}" y2="${hwyY}" stroke="#f3e7d2" stroke-width="2" stroke-dasharray="14 12"/>`+
+    `<circle cx="${W*0.72}" cy="${hwyY}" r="${Math.min(70,H*0.12)}" fill="none" stroke="var(--hwy)" stroke-width="18"/>`;
+  // avenue and side streets
+  const streets = `<rect x="0" y="${aveY-aveW/2}" width="${W}" height="${aveW}" fill="var(--asph)"/>`+
+    `<line x1="0" x2="${W}" y1="${aveY}" y2="${aveY}" stroke="#f3e7d2" stroke-width="2" stroke-dasharray="10 10"/>`+
+    [0.12, 0.88].map(f => `<rect x="${W*f-10}" y="${hwyY+16}" width="20" height="${H-hwyY}" fill="var(--asph)"/>`).join('');
+  // stockyard (north side, under highway)
+  const syX = W*0.14+14, syW = W*0.3, syY = hwyY+32, syH = aveY-aveW/2-syY-18;
+  let pens = '';
+  for(let i=0;i<4;i++) pens += `<rect x="${syX + 8 + i*(syW-16)/4}" y="${syY+10}" width="${(syW-16)/4 - 8}" height="${syH-20}" fill="none" stroke="var(--muted)" stroke-width="1.5"/>`;
+  const stock = `<rect x="${syX}" y="${syY}" width="${syW}" height="${syH}" fill="var(--lot)"/>` + pens;
+  // south side: fire station + trap house
+  const sY = aveY + aveW/2 + 14, sH = H - sY - 34;
+  const fsX = W*0.14+14, fsW = W*0.24;
+  const fire = `<rect x="${fsX}" y="${sY}" width="${fsW}" height="${sH*0.7}" fill="#c0503a" stroke="#7a2f22" stroke-width="2"/>`+
+    [0,1,2].map(i => `<rect x="${fsX + 10 + i*(fsW-20)/3}" y="${sY}" width="${(fsW-20)/3 - 8}" height="${sH*0.3}" fill="#f2e3d0"/>`).join('');
+  const thX = fsX + fsW + 18, thW = Math.min(W*0.4, W - thX - W*0.14 - 10);
+  const yardH = sH*0.42;
+  const house = `<rect x="${thX}" y="${sY}" width="${thW}" height="${sH}" fill="var(--lot)" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 5"/>`+
+    `<rect x="${thX + 12}" y="${sY + yardH}" width="${thW - 24}" height="${sH - yardH - 12}" fill="#f0c74a" stroke="#8a6a12" stroke-width="2.5"/>`;
+  // the car in the front yard (faces the avenue)
+  const cw = Math.min(64, thW*0.36), ch = cw*0.5, cx = thX + thW*0.5 - cw/2, cy = sY + yardH*0.5 - ch/2;
+  const car = `<g><rect x="${cx}" y="${cy}" width="${cw}" height="${ch}" rx="8" fill="#ffcc1a" stroke="#1d1d1d" stroke-width="2.5"/>`+
+    `<rect x="${cx + cw*0.28}" y="${cy + 4}" width="${cw*0.44}" height="${ch - 8}" rx="4" fill="#1d1d1d"/></g>`;
+  const px = cx + cw/2, py = cy - 4;
+  const pin = `<path d="M${px},${py} c-13,-17 -15,-23 -15,-30 a15,15 0 1 1 30,0 c0,7 -2,13 -15,30z" fill="var(--sun)" stroke="#fff" stroke-width="2"/><circle cx="${px}" cy="${py-30}" r="6" fill="#fff"/>`;
+  const rightRoom = W - (thX + thW) > 150;
+  svg.innerHTML = hw + streets + stock + fire + house + car + pin +
+    lab(12, hwyY - 22, '高速道路（インターチェンジ）') +
+    lab(syX + syW/2, syY + syH/2 + 5, '家畜置き場', 'middle') +
+    lab(W - 12, aveY - aveW/2 - 8, 'NW 10th Ave', 'end') +
+    lab(fsX + fsW/2, sY + sH*0.7 + 20, '消防署', 'middle') +
+    lab(thX + thW/2, sY + yardH + (sH - yardH)/2 + 5, 'トラップハウス', 'middle') +
+    (rightRoom ? lab(thX + thW + 12, cy + ch/2 + 5, '焦げトロス') : lab(thX + thW/2, sY + sH + 22, '前庭に焦げトロス', 'middle')) +
+    `<g transform="translate(${W - 30},${H - 30})"><circle r="15" fill="var(--panel)" stroke="var(--muted)"/><path d="M0,-10 L5,4 L0,1 L-5,4Z" fill="var(--ink)"/></g>` +
+    lab(W - 30, H - 50, '北', 'middle', 12);
+}
+const ro = new ResizeObserver(draw); ro.observe(svg);
+}
+</script>

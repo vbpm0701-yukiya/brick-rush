@@ -1,5 +1,5 @@
 window.GTA6 = {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "missions": {
   "chapters": [
    {
@@ -3937,6 +3937,865 @@ window.GTA6 = {
    {
     "title": "alcasthq Strangers by chapter",
     "url": "https://alcasthq.com/?p=87611"
+   }
+  ]
+ },
+ "codes": {
+  "note_ja": "2026年12月2日時点で攻略サイト（WebSearchの要約経由、直接閲覧はブロック）から収集した情報。Rockstar公式の一覧は存在しない。ストーリー・サイドミッション・違法拠点（ギャングのアジト）・オープンワールドの金庫/扉のコードは基本的に固定とされるが、フリーローム中の店舗・銀行・宝石店強盗の金庫コードは毎回ランダムで、一覧のコードは使えない（店員を脅す、付箋・PC画面・倒した警備員から入手、またはスティッキーボムで爆破）。一部攻略サイトはセーブデータによってコードが異なる場合があると注意している。開かない場合は現地の手掛かり（壁の地図・メモ・PC）を確認すること。先頭の0も必ず入力。サイトごとに掲載数（4〜63件）や一部コードが食い違う。",
+  "codes": [
+   {
+    "place": "Moonstone Boutique (back room / acid lab)",
+    "place_ja": "ムーンストーン・ブティック（奥の部屋・アシッドラボ）",
+    "area": "Key Lento",
+    "code": "0420",
+    "type": "扉・ガレージ",
+    "context_ja": "第1章メイン「Lab Fees」。ブライアンの家賃回収で店の奥の部屋のキーパッドに入力。",
+    "hint_ja": "ミッション中に提示される（ブティック奥の扉）。",
+    "reward_ja": "アシッド（ミッション目標）",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Brian's Lockup",
+    "place_ja": "ブライアンのロックアップ（倉庫）",
+    "area": "Key Lento",
+    "code": "7700",
+    "type": "扉・ガレージ",
+    "context_ja": "第1章「Lab Fees」。回収したアシッドを保管する倉庫の扉キーパッド。",
+    "hint_ja": "ブライアンが電話で教えてくれる。",
+    "reward_ja": "ミッション進行",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "'74 Declasse Vamos shed",
+    "place_ja": "'74 デクラス・ヴァモスの小屋（ガレージ）",
+    "area": "Leonida（場所はサイトにより表記揺れ）",
+    "code": "2727",
+    "type": "扉・ガレージ",
+    "context_ja": "第2章「Steal Vehicles for Moses」。ヴァモスが保管された小屋の扉キーパッド。",
+    "hint_ja": "ミッション中に判明。",
+    "reward_ja": "1974年型デクラス・ヴァモス",
+    "confidence": "高",
+    "note_ja": "op.ggでは「Grayson garage」として2727を掲載。"
+   },
+   {
+    "place": "Delights Cabaret (Frankie's office)",
+    "place_ja": "デライツ・キャバレー（フランキーのオフィス）",
+    "area": "Port Gellhorn",
+    "code": "2008",
+    "type": "金庫",
+    "context_ja": "第2章メイン「Afternoon Delight」。奥のオフィスの金庫。",
+    "hint_ja": "ミッション中に判明（詳細は資料により不明）。",
+    "reward_ja": "不明",
+    "confidence": "高",
+    "note_ja": "egamersは「1つのウォークスルーのみの報告で、セーブごとにランダムの可能性あり」と注記。"
+   },
+   {
+    "place": "Raul's Garage (First Impressions)",
+    "place_ja": "ラウルのガレージ（First Impressions）",
+    "area": "Waxman Island, Vice City",
+    "code": "2404",
+    "type": "扉・ガレージ",
+    "context_ja": "ラウルのミッション「First Impressions」。ガレージ外壁のパネル（シャッター用キーパッド）に入力。",
+    "hint_ja": "ミッション中に提示。",
+    "reward_ja": "ミッション進行",
+    "confidence": "高",
+    "note_ja": "「Car Service」完了後、ジェイソンとルシアが揃っていないと開始しない場合があるとの報告。"
+   },
+   {
+    "place": "Sundown Private Airfield (Pilot Pete's hangar)",
+    "place_ja": "サンダウン私設飛行場（パイロット・ピートの格納庫）",
+    "area": "Leonard County",
+    "code": "3718",
+    "type": "金庫",
+    "context_ja": "サイドミッション「The Last Mile: Passing the Torch」。格納庫の赤い扉の奥の部屋にある金庫。",
+    "hint_ja": "ミッション中に判明。",
+    "reward_ja": "現金＋テーブル上にピート専用のユニーク武器（アサルトライフル）",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Kingpin Bowling (back office)",
+    "place_ja": "キングピン・ボウリング（奥のオフィス）",
+    "area": "Port Gellhorn",
+    "code": "0300",
+    "type": "金庫",
+    "context_ja": "Kolt & Associatesの違法拠点強盗（ミッション「Hit Kingpin Bowling」）。",
+    "hint_ja": "ブルックス・ボートワークス2階の壁の地図にコルト系3拠点のコードがまとめて記載。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": "先頭の0も必須（300では不可）。The Tabは0330と掲載、「セーブにより0330」とする資料も。開かなければスティッキーボムで爆破可。"
+   },
+   {
+    "place": "Brooks Boatworks",
+    "place_ja": "ブルックス・ボートワークス",
+    "area": "Port Gellhorn（北東部）",
+    "code": "6823",
+    "type": "金庫",
+    "context_ja": "Kolt & Associatesの違法拠点強盗。倉庫/ドック建物の金庫。",
+    "hint_ja": "灰色の建物の外階段を上った部屋の壁の地図。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "La Cascara Motel (lieutenant's room)",
+    "place_ja": "ラ・カスカラ・モーテル（幹部の部屋）",
+    "area": "Port Gellhorn",
+    "code": "6969",
+    "type": "金庫",
+    "context_ja": "Kolt & Associatesの違法拠点強盗。最上階の幹部の部屋の金庫。",
+    "hint_ja": "ブルックス・ボートワークスの壁の地図。",
+    "reward_ja": "現金・貴重品",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Nova Auto Junkyard",
+    "place_ja": "ノヴァ・オート廃車場",
+    "area": "Hamlet",
+    "code": "7777",
+    "type": "金庫",
+    "context_ja": "M7の違法拠点強盗。事務所の金庫。",
+    "hint_ja": "金庫の後ろの壁に記載。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Sunrise RV Park (dock building)",
+    "place_ja": "サンライズRVパーク（ドック小屋）",
+    "area": "Leonida（Kingfishers縄張り）",
+    "code": "6769",
+    "type": "金庫",
+    "context_ja": "Kingfishersの違法拠点強盗。ドック建物の金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Palmer Fishing Warehouse (upstairs)",
+    "place_ja": "パーマー漁業倉庫（2階）",
+    "area": "Leonida（La Polilla Negra拠点）",
+    "code": "1886",
+    "type": "金庫",
+    "context_ja": "La Polilla Negraの違法拠点強盗。2階の金庫。",
+    "hint_ja": "拠点内の表示（1886を示唆）。",
+    "reward_ja": "現金",
+    "confidence": "低",
+    "note_ja": "1886（games.gg・Dexerto・GameRant）と1887（GTABase）で食い違い。「表示は1886だが実際は1887で開いた」との報告あり。両方試すこと。"
+   },
+   {
+    "place": "Watson Bay Safehouse",
+    "place_ja": "ワトソン・ベイのセーフハウス",
+    "area": "Watson Bay",
+    "code": "1819",
+    "type": "金庫",
+    "context_ja": "La Polilla Negraの違法拠点強盗。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Fam Fix / Farm Fix Meth Lab (upstairs office)",
+    "place_ja": "ファーム・フィックス覚醒剤ラボ（2階事務所）",
+    "area": "Leonida",
+    "code": "2121",
+    "type": "金庫",
+    "context_ja": "違法拠点強盗（終盤章）。2階事務所の金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": "名称はFam Fix / Farm Fixの表記揺れあり。"
+   },
+   {
+    "place": "Thirsty Wolf Biker Clubhouse",
+    "place_ja": "サースティ・ウルフ・バイカー・クラブハウス",
+    "area": "Ambrosia周辺",
+    "code": "1982",
+    "type": "金庫",
+    "context_ja": "バイカー拠点の違法拠点強盗。戦利品部屋の金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": "「Biker Hideout」と表記するサイトもある。"
+   },
+   {
+    "place": "Illegal Sneaker Trade (Drip Drops)",
+    "place_ja": "違法スニーカー取引所（ドリップ・ドロップス）",
+    "area": "Vice City",
+    "code": "4124",
+    "type": "金庫",
+    "context_ja": "San4Sanの違法拠点強盗。アジトの金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金・スニーカー等",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Janjak's Garage",
+    "place_ja": "ジャンジャックのガレージ",
+    "area": "La Perle, Vice City",
+    "code": "4444",
+    "type": "金庫",
+    "context_ja": "San4Sanの違法拠点強盗。事務所隣の部屋の金庫。屋根から侵入すると楽。",
+    "hint_ja": "冷蔵庫に貼られたメモ。",
+    "reward_ja": "現金（約$2,200〜$14,500と報告に幅）、ユニークライフル、車",
+    "confidence": "高",
+    "note_ja": "報酬額はサイトごとに大きく異なる。"
+   },
+   {
+    "place": "Casa Guardia",
+    "place_ja": "カーサ・グアルディア",
+    "area": "Little Cuba, Vice City",
+    "code": "1965",
+    "type": "金庫",
+    "context_ja": "Guardia Brothersの違法拠点強盗。アジトの金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Saber Shipping Yard",
+    "place_ja": "セイバー・シッピング・ヤード",
+    "area": "Little Cuba, Vice City",
+    "code": "8046",
+    "type": "金庫",
+    "context_ja": "Guardia Brothersの違法拠点強盗。事務所の金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Saber Shipping Facility",
+    "place_ja": "セイバー・シッピング施設",
+    "area": "Balsero, Vice City",
+    "code": "1122",
+    "type": "金庫",
+    "context_ja": "Guardia Brothersの違法拠点強盗。倉庫の金庫。",
+    "hint_ja": "拠点内で探索。",
+    "reward_ja": "現金",
+    "confidence": "低",
+    "note_ja": "大半のサイトは1122だが、1965（カーサ・グアルディアと同じ数字）とするガイドもあり両方試すよう推奨。一部サイトは「報告ベース」扱い。"
+   },
+   {
+    "place": "Leonida Carrier Warehouse",
+    "place_ja": "レオニダ・キャリア倉庫",
+    "area": "Balsero, Vice City",
+    "code": "9256",
+    "type": "金庫",
+    "context_ja": "Guardia Brothersの違法拠点強盗。",
+    "hint_ja": "隣の事務所のノートPCにコード表示。",
+    "reward_ja": "現金・武器（GRX-556との報告）",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Chatfield Storage & Logistics",
+    "place_ja": "チャットフィールド倉庫・物流",
+    "area": "Leonida",
+    "code": "5800",
+    "type": "金庫",
+    "context_ja": "違法拠点強盗。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "tracker.ggのみ掲載（ガレージ/キーパッドとの記載もあり）。"
+   },
+   {
+    "place": "Pelican Valley Research Outpost (computer)",
+    "place_ja": "ペリカン・バレー研究前哨基地（パソコン）",
+    "area": "Grassrivers",
+    "code": "CLEAVES",
+    "type": "その他",
+    "context_ja": "前哨基地のパソコンのログインパスワード。ログインすると金庫コードのヒントが得られる。",
+    "hint_ja": "家の中の床に書かれている。",
+    "reward_ja": "金庫コード（0072）の情報",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Pelican Valley Research Outpost (Titanvault safe)",
+    "place_ja": "ペリカン・バレー研究前哨基地（金庫）",
+    "area": "Grassrivers",
+    "code": "0072",
+    "type": "金庫",
+    "context_ja": "前哨基地の金庫。",
+    "hint_ja": "パソコン（パスワードCLEAVES）内の情報。「0036を2倍」という形のヒントとの報告も。",
+    "reward_ja": "現金・ドック小屋のコードのメモ",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Pelican Valley dock shack door",
+    "place_ja": "ペリカン・バレーのドック小屋（扉）",
+    "area": "Grassrivers",
+    "code": "0212",
+    "type": "扉・ガレージ",
+    "context_ja": "前哨基地近くのドック小屋の扉キーパッド。",
+    "hint_ja": "前哨基地の金庫内のメモ等。",
+    "reward_ja": "小屋内の戦利品",
+    "confidence": "高",
+    "note_ja": "tracker.ggは「Pelican Valley Boathouse」として掲載。"
+   },
+   {
+    "place": "Cottonmouth Lake abandoned trailer",
+    "place_ja": "コットンマウス湖の廃トレーラー",
+    "area": "Grassrivers南",
+    "code": "44017",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫（5桁）。",
+    "hint_ja": "トレーラー周辺で探索。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": "beatcopgameはKey Lentoの金庫にも同コードを紐付けているが未確認。"
+   },
+   {
+    "place": "Marbelle Hotel (ground floor)",
+    "place_ja": "マーベル・ホテル（1階）",
+    "area": "Crosstown, Vice City",
+    "code": "955214",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫（6桁）。サイレントヒル風のイースターエッグ付き。",
+    "hint_ja": "屋上の古いメモ／最上階の壁に記載。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Casa de Empeño",
+    "place_ja": "カーサ・デ・エンペーニョ（質屋）",
+    "area": "Vice City",
+    "code": "1680",
+    "type": "金庫",
+    "context_ja": "第3章「Yasmani's Jewelry Jobs」。奥の部屋の金庫。",
+    "hint_ja": "ミッション中に判明。",
+    "reward_ja": "バッファロー頭骨のチェーン（依頼品）",
+    "confidence": "高",
+    "note_ja": "ヤスマニの依頼中のみ有効。通常の宝石店強盗はランダム。"
+   },
+   {
+    "place": "Richardson Jewelry & Diamonds",
+    "place_ja": "リチャードソン・ジュエリー＆ダイヤモンド",
+    "area": "Vice City",
+    "code": "6815",
+    "type": "金庫",
+    "context_ja": "第3章「Yasmani's Jewelry Jobs」。中央の部屋の金庫。",
+    "hint_ja": "ミッション中に判明。",
+    "reward_ja": "ダイヤモンドの指輪（依頼品）",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Donovan Banks & Co.",
+    "place_ja": "ドノヴァン・バンクス＆Co.",
+    "area": "Vice City",
+    "code": "0104",
+    "type": "金庫",
+    "context_ja": "第3章「Yasmani's Jewelry Jobs」。裏の長い廊下の中ほどにある金庫。",
+    "hint_ja": "ミッション中に判明。",
+    "reward_ja": "アメジストのネックレス（依頼品）",
+    "confidence": "高",
+    "note_ja": "先頭の0も入力。"
+   },
+   {
+    "place": "Avery Pawn",
+    "place_ja": "エイヴリー質屋",
+    "area": "Leonida",
+    "code": "6499",
+    "type": "金庫",
+    "context_ja": "メインのオプションミッション「Hit Avery Pawn」。奥の金庫。",
+    "hint_ja": "店員を脅すとコードを教えてくれる。",
+    "reward_ja": "現金",
+    "confidence": "中",
+    "note_ja": "PowerPyxの1プレイでの値で、ランダムの可能性ありと明記。"
+   },
+   {
+    "place": "Black Eagle warehouse (office door)",
+    "place_ja": "ブラック・イーグル倉庫（事務所の扉）",
+    "area": "Vice City",
+    "code": "789987",
+    "type": "扉・ガレージ",
+    "context_ja": "オープンワールド。事務所扉のキーパッド。",
+    "hint_ja": "倉庫内で探索。",
+    "reward_ja": "事務所内の金庫へアクセス",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Black Eagle warehouse (safe)",
+    "place_ja": "ブラック・イーグル倉庫（金庫）",
+    "area": "Vice City",
+    "code": "031462",
+    "type": "金庫",
+    "context_ja": "事務所内の金庫（789987で扉を開けた後）。",
+    "hint_ja": "倉庫内で探索。",
+    "reward_ja": "ブラック・イーグル・インポート Kalinga .50",
+    "confidence": "高",
+    "note_ja": "6桁、先頭の0も入力。"
+   },
+   {
+    "place": "Vanessa's laptop (Chapter 3 apartment)",
+    "place_ja": "ヴァネッサのノートPC（第3章のアパート）",
+    "area": "Vice City",
+    "code": "Muffins - Queen - 15",
+    "type": "その他",
+    "context_ja": "第3章のアパートにあるノートPCのパスワード。単語を MUFFINS → QUEEN → 15 の順に選択。ログイン後WhatUpの「Unknown」とのチャットにガレージコードあり。",
+    "hint_ja": "PC周辺の手掛かり。",
+    "reward_ja": "デル・リオ通りガレージのコード（92665）",
+    "confidence": "高",
+    "note_ja": "Boobieのノートとする資料もある。第3章終了後は取得不可との注意あり。"
+   },
+   {
+    "place": "Del Rio Boulevard Garage (next to Auntie's Place)",
+    "place_ja": "デル・リオ通りのガレージ（アンティーズ・プレイス横）",
+    "area": "La Perle, Vice City",
+    "code": "92665",
+    "type": "扉・ガレージ",
+    "context_ja": "ノートPCのメッセージで判明するガレージのキーパッド。",
+    "hint_ja": "ヴァネッサのノートPC（WhatUpのメッセージ）。",
+    "reward_ja": "ガレージ（1台・武器ロッカー付き）を無料入手＋ヴァネッサのピンクのPfister Growler",
+    "confidence": "高",
+    "note_ja": "第3章中に開けること推奨。"
+   },
+   {
+    "place": "Key Lento party house garage",
+    "place_ja": "キー・レントのパーティーハウスのガレージ",
+    "area": "Key Lento",
+    "code": "092319",
+    "type": "扉・ガレージ",
+    "context_ja": "オープンワールドのガレージ扉キーパッド。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "Abandoned laundromat (reinforced wall safe)",
+    "place_ja": "廃コインランドリー（補強壁金庫）",
+    "area": "Ambrosia",
+    "code": "62412",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫（5桁）。",
+    "hint_ja": "外のはしごを登り窓から入った最上階のカードの下。",
+    "reward_ja": "現金",
+    "confidence": "高",
+    "note_ja": "所在地をBelville・Port Gellhornとする資料もあり。"
+   },
+   {
+    "place": "Belpoint Shipwreck (sunken yacht)",
+    "place_ja": "ベルポイントの難破ヨット",
+    "area": "Belpoint Island",
+    "code": "4242",
+    "type": "金庫",
+    "context_ja": "海岸の難破ヨット中央部の小部屋にある金庫。",
+    "hint_ja": "難破船内の壁（絵の裏）にコード。",
+    "reward_ja": "現金",
+    "confidence": "低",
+    "note_ja": "4242（GameRant・gta6.house他）と731997（tracker.gg他）で食い違い。4242はAmbrosiaのBig Day Motel 115号室のコードと混同の可能性も指摘。現地の手掛かりを確認し、4242→731997の順で試すこと。"
+   },
+   {
+    "place": "Big Day Motel Room 115",
+    "place_ja": "ビッグ・デイ・モーテル115号室",
+    "area": "Ambrosia",
+    "code": "4242",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "ベルポイント難破船の情報で言及されたのみ。"
+   },
+   {
+    "place": "Mount Kalaga National Park firewatch shed",
+    "place_ja": "マウント・カラガ国立公園の火の見小屋",
+    "area": "Mount Kalaga National Park",
+    "code": "69185",
+    "type": "扉・ガレージ",
+    "context_ja": "オープンワールドの扉キーパッド。",
+    "hint_ja": "不明",
+    "reward_ja": "小屋内の戦利品",
+    "confidence": "低",
+    "note_ja": "69185（TechWiser・The Tab・Gameboost）に対しCultured Vulturesは691865と掲載。"
+   },
+   {
+    "place": "President's Bunker door (Sharktooth Island)",
+    "place_ja": "大統領のバンカー扉（シャークトゥース島）",
+    "area": "Sharktooth Island（Waning Sands北・Leonard County）",
+    "code": "010317",
+    "type": "扉・ガレージ",
+    "context_ja": "「President Russo's Bunkers」クエストライン。バンカー扉のキーパッド。",
+    "hint_ja": "クエスト内の手掛かり。",
+    "reward_ja": "バンカー内へ進入",
+    "confidence": "高",
+    "note_ja": ""
+   },
+   {
+    "place": "President's Bunker safe",
+    "place_ja": "大統領のバンカー内の金庫",
+    "area": "Sharktooth Island",
+    "code": "2975",
+    "type": "金庫",
+    "context_ja": "同クエストライン。機密文書の「Protocol #2」で2341を並べ替えて導く。",
+    "hint_ja": "バンカー内の機密文書。",
+    "reward_ja": "写真（次のバンカーのヒント）",
+    "confidence": "高",
+    "note_ja": "Escorenewsは2341（または1〜4の並べ替え）と記載しており、2341は手掛かりの数字。"
+   },
+   {
+    "place": "Second presidential bunker hatch",
+    "place_ja": "2つ目の大統領バンカーのハッチ",
+    "area": "North Mariana County（諸説あり）",
+    "code": "085355",
+    "type": "扉・ガレージ",
+    "context_ja": "同クエストライン。2つ目のバンカーのハッチ。",
+    "hint_ja": "金庫の写真の裏の単語「OBSESS」を数字に変換。",
+    "reward_ja": "最終報酬は戦車との報告",
+    "confidence": "中",
+    "note_ja": "所在地はTola Bay〜Big Pine間、Grassrivers北西など資料で異なる。"
+   },
+   {
+    "place": "Frampton Island bunker",
+    "place_ja": "フランプトン島のバンカー",
+    "area": "Frampton Island",
+    "code": "3612",
+    "type": "扉・ガレージ",
+    "context_ja": "ホラー系イースターエッグのバンカー。島西側の扉横のキーパッド。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "u7buyのみ掲載。"
+   },
+   {
+    "place": "South Point Airfield alien facility door",
+    "place_ja": "サウスポイント飛行場のエイリアン施設の扉",
+    "area": "South Point Airfield（Hamlet南）",
+    "code": "2314",
+    "type": "扉・ガレージ",
+    "context_ja": "ストレンジャーミッション「UFO Abduction / Alien Rescue」。夢の中のキーパッド。",
+    "hint_ja": "キーパッド上の壁の4群の縦線の本数を数える。",
+    "reward_ja": "ステータス強化",
+    "confidence": "低",
+    "note_ja": "プレイヤーごとに変動。2314・2134・2341・1324などの報告あり。必ず自分のゲームで線を数えること。"
+   },
+   {
+    "place": "Slum House",
+    "place_ja": "スラムハウス",
+    "area": "Vice City",
+    "code": "9790",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "alcasthqのみ掲載。"
+   },
+   {
+    "place": "Cigar Import front",
+    "place_ja": "シガー輸入店（フロント企業）",
+    "area": "Vice City",
+    "code": "1426",
+    "type": "扉・ガレージ",
+    "context_ja": "オープンワールドの扉キーパッド。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "「報告ベース」で未確認扱い。"
+   },
+   {
+    "place": "Waning Sands large safe (A)",
+    "place_ja": "ウェイニング・サンズの大型金庫（A）",
+    "area": "Waning Sands",
+    "code": "1282",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "metaforge掲載。op.ggは「コミュニティ情報・ゲームにより異なる可能性」と表記。"
+   },
+   {
+    "place": "Waning Sands large safe (B)",
+    "place_ja": "ウェイニング・サンズの大型金庫（B）",
+    "area": "Waning Sands",
+    "code": "2407",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "同上。"
+   },
+   {
+    "place": "Capri large safe",
+    "place_ja": "カプリの大型金庫",
+    "area": "Capri",
+    "code": "2526",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "metaforgeで「報告ベース」。"
+   },
+   {
+    "place": "Ambrosia small reinforced safe",
+    "place_ja": "アンブロシアの小型補強金庫",
+    "area": "Ambrosia",
+    "code": "6241",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "metaforge掲載。廃コインランドリーの62412と関係ある可能性があるが不明。"
+   },
+   {
+    "place": "Stormy (back room)",
+    "place_ja": "ストーミー（奥の部屋）",
+    "area": "Vice City",
+    "code": "7869",
+    "type": "金庫",
+    "context_ja": "オープンワールドの金庫。",
+    "hint_ja": "不明",
+    "reward_ja": "不明",
+    "confidence": "中",
+    "note_ja": "metaforge・op.ggで「報告/コミュニティ」扱い。"
+   },
+   {
+    "place": "Carter Mining Boathouse",
+    "place_ja": "カーター・マイニングのボートハウス",
+    "area": "Leonida",
+    "code": "（毎回変動）",
+    "type": "金庫",
+    "context_ja": "違法拠点強盗。南東入口付近の金庫。",
+    "hint_ja": "梱包台の黄色いメモにコード。",
+    "reward_ja": "現金",
+    "confidence": "中",
+    "note_ja": "コードは毎回変わるとされる（tracker.gg）。固定値なし。"
+   },
+   {
+    "place": "Fleeca Bank Washington Beach (Credit Check)",
+    "place_ja": "フリーカ銀行ワシントン・ビーチ支店（Credit Check）",
+    "area": "Washington Beach, Vice City",
+    "code": "0541",
+    "type": "金庫",
+    "context_ja": "第3章「Credit Check」の1軒目の銀行。",
+    "hint_ja": "行員を脅すとコードが表示されメモアプリに保存。",
+    "reward_ja": "現金",
+    "confidence": "低",
+    "note_ja": "銀行コードはセーブごとに変わるとの報告。表示された番号を優先。"
+   },
+   {
+    "place": "Fleeca Bank Downtown (Credit Check)",
+    "place_ja": "フリーカ銀行ダウンタウン支店（Credit Check）",
+    "area": "Downtown, Vice City",
+    "code": "2155 / 3652",
+    "type": "金庫",
+    "context_ja": "「Credit Check」の銀行。",
+    "hint_ja": "警備室のPC／行員を脅すとメモアプリに保存。",
+    "reward_ja": "現金",
+    "confidence": "低",
+    "note_ja": "2155・3652・0541・1264・1641・8794など複数報告。3652をVCIA支店とする資料も。毎回変動と考えるべき。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "GTA 6 Safe Codes List: All 29 Codes and Where to Use Them (games.gg)",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/"
+   },
+   {
+    "title": "Grand Theft Auto 6 Jewelry Stores Guide (games.gg)",
+    "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-jewelry-stores-guide-locations-codes/"
+   },
+   {
+    "title": "GTA 6 Safe Codes, Door Codes and Passwords (MetaForge)",
+    "url": "https://metaforge.app/gta-6/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA 6 Safe Codes: All Safe & Door Codes (thebestmods)",
+    "url": "https://thebestmods.com/gta-6/safe-codes/"
+   },
+   {
+    "title": "GTA 6 Safe Codes: Janjak's Garage 4444 and Every Code (outputlag)",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA 6 Safe Codes & Door Codes (op.gg)",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA 6 Safe Codes: All 48 Known Codes and Passwords (meowdb)",
+    "url": "https://meowdb.com/gta6/safe-codes"
+   },
+   {
+    "title": "GTA 6 Safe Codes All 44 Combinations (gta6heists)",
+    "url": "https://www.gta6heists.com/robberies/safe-codes"
+   },
+   {
+    "title": "All Safe Codes (Game8)",
+    "url": "https://game8.co/games/GTA-6/archives/638784"
+   },
+   {
+    "title": "All Door Codes (Game8)",
+    "url": "https://game8.co/games/GTA-6/archives/639051"
+   },
+   {
+    "title": "GTA 6 Safe Codes for Illegal Operations (VICE)",
+    "url": "https://www.vice.com/en/article/all-gta-6-safe-codes-illegal-operations/"
+   },
+   {
+    "title": "Every Safe Code, Keypad Combination & Laptop Password in GTA 6 (Game Rant)",
+    "url": "https://gamerant.com/gta-6-safe-codes-keypad-combinations-door-passwords-list/"
+   },
+   {
+    "title": "All safe codes, keypad combinations & passwords in GTA 6 (Escorenews)",
+    "url": "https://escorenews.com/en/article/82954-all-safe-codes-keypad-combinations-passwords-in-gta-6-every-main-story-and-open-world-pin"
+   },
+   {
+    "title": "All GTA 6 Codes (AlcastHQ)",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA 6 Safe Codes: All 63 Safes (tracker.gg)",
+    "url": "https://tracker.gg/gta6/safe-codes"
+   },
+   {
+    "title": "All Safe Codes & Locations in GTA 6 (Dexerto)",
+    "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/"
+   },
+   {
+    "title": "All GTA 6 Safe Codes & Locations (GTABase)",
+    "url": "https://www.gtabase.com/gta-6/map/?feature=safe"
+   },
+   {
+    "title": "GTA 6 All Safe Codes (VGC)",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/"
+   },
+   {
+    "title": "GTA 6 President's Bunker questline walkthrough (VGC)",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/"
+   },
+   {
+    "title": "GTA 6 Secret Bunkers Guide (pro-gamer.gg)",
+    "url": "https://pro-gamer.gg/gta-6-secret-bunkers-guide-codes-010317-2975-085355-free-tank/"
+   },
+   {
+    "title": "GTA 6 Bunker Locations (u7buy)",
+    "url": "https://www.u7buy.com/blog/gta-6-bunker-locations/"
+   },
+   {
+    "title": "A full list of all the door and safe codes (The Tab)",
+    "url": "https://thetab.com/2026/11/25/a-full-list-of-all-the-door-and-safe-codes-you-need-during-gta-6"
+   },
+   {
+    "title": "All Door Codes and Door Locations in GTA 6 (TechWiser)",
+    "url": "https://techwiser.com/gta-6-doors-codes-locations/"
+   },
+   {
+    "title": "GTA 6: All Safe Combination Codes (Cultured Vultures)",
+    "url": "https://culturedvultures.com/gta-6-all-door-codes-and-safe-combinations/"
+   },
+   {
+    "title": "All GTA 6 Door Codes (Gameboost)",
+    "url": "https://gameboost.com/blog/gta-6-door-codes"
+   },
+   {
+    "title": "How to Get Safe Codes in GTA 6 (Beebom)",
+    "url": "https://beebom.com/gta-6-safe-codes/"
+   },
+   {
+    "title": "GTA 6 Safe Codes: All Known Combinations (Roonby)",
+    "url": "https://roonby.com/2026/11/19/gta-6-safe-codes-all-known-combinations-and-how-to-find-them/amp/"
+   },
+   {
+    "title": "GTA 6 safe codes (beatcopgame)",
+    "url": "https://beatcopgame.com/?p=76106"
+   },
+   {
+    "title": "GTA 6 Safe Codes: Where to Find Them (PlayNews)",
+    "url": "https://www.playnews.gg/en/guides/gta-6-safe-codes-where-to-find-them-and-what-to-do-without-them"
+   },
+   {
+    "title": "How to get safe codes in GTA 6 (PC Gamer)",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/"
+   },
+   {
+    "title": "GTA 6 How to Unlock Safes When Robbing Stores (GamesFuze)",
+    "url": "https://gamesfuze.com/guides/gta-6-how-to-unlock-safes-when-robbing-stores/"
+   },
+   {
+    "title": "GTA 6 Lab Fees Mission Walkthrough (VGC)",
+    "url": "https://www.videogameschronicle.com/guide/gta-6-lab-fees-mission-walkthrough/"
+   },
+   {
+    "title": "GTA 6 Lab Fees mission guide codes (GamesFuze)",
+    "url": "https://gamesfuze.com/guides/gta-6-lab-fees-mission-guide-codes/"
+   },
+   {
+    "title": "First Impressions walkthrough (theclick.gg)",
+    "url": "https://www.theclick.gg/?p=119710"
+   },
+   {
+    "title": "Kolt gang operations safe codes (theclick.gg)",
+    "url": "https://www.theclick.gg/?p=118536"
+   },
+   {
+    "title": "The Last Mile: Passing the Torch (PowerPyx)",
+    "url": "https://www.powerpyx.com/?p=372374"
+   },
+   {
+    "title": "Hit Avery Pawn walkthrough (PowerPyx)",
+    "url": "https://www.powerpyx.com/?p=372039"
+   },
+   {
+    "title": "Yasmani's Jewelry Jobs walkthrough (PowerPyx)",
+    "url": "https://www.powerpyx.com/?p=369794"
+   },
+   {
+    "title": "GTA 6 Sundown Private Airfield Safe Code (Followchain)",
+    "url": "https://www.followchain.org/gta-6-sundown-private-airfield-safe-code/"
+   },
+   {
+    "title": "GTA 6 : Comment braquer le garage de Janjak (ayther.fr)",
+    "url": "https://ayther.fr/gta-6-comment-braquer-le-garage-de-janjak/"
+   },
+   {
+    "title": "GTA 6 Janjak's Garage Safe Code (Beebom)",
+    "url": "https://beebom.com/gta-6-janjaks-garage-safe-code/"
+   },
+   {
+    "title": "GTA 6 Afternoon Delight guide (egamers.io)",
+    "url": "https://egamers.io/gta-6-afternoon-delight-guide-should-jason-dance-plus-the-reported-safe-code/"
+   },
+   {
+    "title": "GTA 6 Leonida Carrier Warehouse (GTABoom)",
+    "url": "https://www.gtaboom.com/gta-6-leonida-carrier-warehouse-robbery-guide-f258"
+   },
+   {
+    "title": "Belpoint shipwreck Safe Code (gta6safecode.com)",
+    "url": "https://gta6safecode.com/safe/belpoint-shipwreck/"
+   },
+   {
+    "title": "GTA 6: La Perle Garage Code (KeenGamer)",
+    "url": "https://www.keengamer.com/articles/guides/gta-6-la-perle-garage-code-location-and-free-car/"
+   },
+   {
+    "title": "Del Rio Boulevard Garage (GTABase)",
+    "url": "https://www.gtabase.com/gta-6/properties/del-rio-boulevard-garage"
+   },
+   {
+    "title": "GTA 6 UFO Abduction (GTABase)",
+    "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
+   },
+   {
+    "title": "GTA VI Credit Check Walkthrough (Rare Thief)",
+    "url": "https://rarethief.com/gta-vi-credit-check-walkthrough/"
    }
   ]
  }

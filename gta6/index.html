@@ -298,7 +298,7 @@ codes(){
   const list = all.filter(c => (codeCat==='すべて' || c.type===codeCat) && match(c.place, c.place_ja, c.area, c.code, c.context_ja, c.hint_ja, c.reward_ja, c.note_ja))
     .sort((a,b) => String(a.place_ja||a.place).localeCompare(String(b.place_ja||b.place), 'ja'));
   let h = `<p class="lead">金庫・扉・ガレージの暗証番号です（${all.length}件）。上の検索欄に場所名や番号を入れると絞り込めます。</p>`;
-  if(C.note_ja) h += `<div class="note">${esc(C.note_ja)}</div>`;
+  if(C.note_ja) h += `<details class="note"><summary><b>開かないときは</b>（店や銀行の金庫は毎回ランダムなど）</summary>${esc(C.note_ja)}</details>`;
   h += `<div class="filters">${cats.map(c => `<button data-ccat="${esc(c)}" aria-pressed="${c===codeCat}">${esc(c)}</button>`).join('')}</div>`;
   h += list.length ? `<div class="codegrid">${list.map(c => `<div class="codecard"><div class="top2"><div><h3>${hl(c.place_ja || c.place)}</h3><span class="hold">${hl(c.place)}${c.area ? ' ・ '+hl(c.area) : ''}</span></div><span class="tag ${conf(c.confidence)}">確度 ${esc(c.confidence||'中')}</span></div>
     <div class="pin">${hl(c.code)}</div>

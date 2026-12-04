@@ -1,5 +1,5 @@
 window.GTA6 = {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "missions": {
   "chapters": [
    {
@@ -4602,6 +4602,18 @@ window.GTA6 = {
     "reward_ja": "現金",
     "confidence": "低",
     "note_ja": "2155・3652・0541・1264・1641・8794など複数報告。3652をVCIA支店とする資料も。毎回変動と考えるべき。"
+   },
+   {
+    "place": "Ayoka Jewelers (Akoya Jewelers)",
+    "place_ja": "アヨーカ宝石店",
+    "area": "Vice Beach（Ocean Beach / Washington Beach とする記事も）",
+    "code": "2608",
+    "type": "金庫",
+    "context_ja": "宝石店強盗。奥の廊下にある大金庫。小さい金庫は番号不要で、廊下右の事務所で右スティックを回して開ける。",
+    "hint_ja": "奥の事務所のパソコン横の壁に貼られた付箋",
+    "reward_ja": "",
+    "confidence": "低",
+    "note_ja": "2608は2記事（同じサイト）、2415とする動画もあり。強盗の金庫は毎回ランダムとする記事も多い。開かなければ付箋を確認。"
    }
   ],
   "sources": [
@@ -4796,6 +4808,18 @@ window.GTA6 = {
    {
     "title": "GTA VI Credit Check Walkthrough (Rare Thief)",
     "url": "https://rarethief.com/gta-vi-credit-check-walkthrough/"
+   },
+   {
+    "title": "gta6.house - Ayoka Jewelers robbery guide",
+    "url": "https://gta6.house/guides/gta-6-ayoka-jewelers-robbery-safe-code"
+   },
+   {
+    "title": "gta6.house - Ayoka Jewelers",
+    "url": "https://gta6.house/library/businesses/ayoka-jewelers"
+   },
+   {
+    "title": "KeenGamer - All 20 Jewelry Store Locations",
+    "url": "https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/"
    }
   ]
  }

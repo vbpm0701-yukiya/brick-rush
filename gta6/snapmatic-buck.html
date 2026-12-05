@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>スナップマティック雄鹿 略図</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* VOICE everyday — a field sketch from the Leonida 攻略ノート
+   IDEA a hunter's hand-drawn search map
+   PICTURE coastline NE of Grayson, freeway, hatched search strip between road and sea, buck silhouette
+   COLOUR sand ground, scrub green land, teal sea, coral search zone
+   TYPE Big Shoulders Display + Noto Sans JP
+   LAYOUT title, map full width, steps and facts under it */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#0c1a22);--panel:light-dark(#fff,#12262f);--ink:light-dark(#18232a,#eef3f2);--muted:light-dark(#5b6870,#9fb3b6);--rule:light-dark(#e6dccb,#24414b);--land:light-dark(#c9d8a8,#2d4a35);--land2:light-dark(#b3c78e,#264030);--sea:light-dark(#5fb8c2,#1d6f78);--hwy:light-dark(#6d747b,#55636b);--town:light-dark(#e6dccb,#3a4a50);--acc:light-dark(#0a8f8a,#2cc9c0);--sun:light-dark(#e8452a,#ff6b4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font-family:"Big Shoulders Display","Noto Sans JP",sans-serif;font-weight:900;font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0}
+h2{font-size:18px;margin:0 0 8px}
+.sub{color:var(--muted);font-size:14.5px;margin:6px 0 0}
+header{padding-block:22px 14px}
+.fig{position:relative;height:clamp(380px,62vw,560px);border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--sea)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--panel);stroke-width:4px;fill:var(--ink);font-family:"Noto Sans JP",sans-serif;font-weight:700}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;padding-block:18px 10px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-size:15px}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;font-size:15px}
+dt{color:var(--muted)}
+dd{margin:0}
+.big{font-family:"Big Shoulders Display",sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.note{color:var(--muted);font-size:13.5px;padding-block:6px 36px}
+a{color:var(--acc)}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1>スナップマティックの雄鹿</h1>
+  <p class="sub">Snapmatic Buck（伝説の動物）。Grayson の北東、高速道路と海のあいだの海岸沿いに出ます。Bret からヒントのメッセージが届いてから出現します。</p>
+</div></header>
+
+<div class="band"><div class="wrap">
+  <div class="fig" role="img" aria-label="Grayson 北東の略図。町の北東に高速道路が海岸と並んで走り、高速道路と海のあいだの帯が雄鹿の探索範囲。"><svg id="map"></svg></div>
+
+  <div class="cols">
+    <div class="card"><h2>見つけ方</h2><ol>
+      <li>Bret Vogel の頼み事を進め、雄鹿のヒントのメッセージを受け取る。これが来るまで雄鹿は出現しない。</li>
+      <li>Grayson から北東へ向かい、海沿いを走る高速道路まで出る。</li>
+      <li>高速道路と海のあいだ（地図の赤い帯）を、海に近いほうから探す。マップにアイコンは出ないので目視で探す。</li>
+      <li>見つけたらカメラ（双眼鏡）で調べ、表示が「Unique」になっていることを確認。角の枝分かれが20以上ある大きな鹿。</li>
+      <li>写真を撮る、または狩る。</li>
+    </ol></div>
+    <div class="card"><h2>データ</h2><dl>
+      <dt>出現条件</dt><dd>Bret からヒントが届いた後</dd>
+      <dt>見分け方</dt><dd>角の枝分かれ20以上・「Unique」表示</dd>
+      <dt>おすすめ武器</dt><dd>Shrewsbury SM-69（Bret の頼み事で手に入るライフル）</dd>
+      <dt>報酬</dt><dd><span class="big">$6,400〜11,250</span></dd>
+      <dt>食い違い</dt><dd>Mount Kalaga 国立公園とする表もあるが、多数派は Grayson 北東の海岸</dd>
+    </dl></div>
+  </div>
+
+  <p class="note">これは攻略記事の文章をもとに描いた略図で、海岸線や道の形は実際とは違います。広い範囲なので、ゲーム内マップの Grayson 北東の海岸を目安にしてください。<br>出典：<a href="https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-snapmatic-buck-location-legendary-animal" target="_blank" rel="noopener">PlayStationTrophies</a> ・ <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/" target="_blank" rel="noopener">PC Gamer</a> ・ <a href="https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/" target="_blank" rel="noopener">Insider Gaming</a> ・ <a href="https://thebestmods.com/gta-6/snapmatic-buck-location/" target="_blank" rel="noopener">TheBestMods</a> ・ <a href="https://games.gg/grand-theft-auto-vi/guides/all-snapmatic-animal-locations-in-gta-6/" target="_blank" rel="noopener">games.gg</a> ・ <a href="https://www.gta-xtreme.com/en/gta-6-snapmatic-buck-location" target="_blank" rel="noopener">GTA-Xtreme</a> ・ <a href="https://conquestcapped.com/guides/gta-6/legendary-animals/" target="_blank" rel="noopener">ConquestCapped</a></p>
+</div></div>
+
+<script>
+{
+const svg = document.getElementById('map');
+function draw(){
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if(!W) return;
+  const narrow = W < 520, fs = narrow ? 13 : 14;
+  const lab = (x, y, t, a='start', sz=fs) => `<text x="${x}" y="${y}" font-size="${sz}" text-anchor="${a}">${t}</text>`;
+  // coast runs from top-left area down to the right: land is lower-left, sea upper-right
+  const coast = t => [W*(0.05 + t*0.95), H*(0.12 + t*0.62) + Math.sin(t*9)*12];
+  const N = 24;
+  let land = `M0,${H} L0,${coast(0)[1]} `;
+  for(let i=0;i<=N;i++){ const [x,y] = coast(i/N); land += `L${x},${y} `; }
+  land += `L${W},${H} Z`;
+  // freeway parallel to coast, offset inland
+  const off = Math.min(80, W*0.09);
+  let fw = '';
+  for(let i=0;i<=N;i++){ const [x,y] = coast(i/N); fw += (i?'L':'M') + `${x - off*0.45},${y + off} `; }
+  // search strip between freeway and coast, NE of Grayson (t from 0.35 to 0.85)
+  const a = 0.35, b = 0.85;
+  let strip = '';
+  for(let i=0;i<=N;i++){ const t = a + (b-a)*i/N; const [x,y] = coast(t); strip += (i?'L':'M') + `${x},${y} `; }
+  for(let i=N;i>=0;i--){ const t = a + (b-a)*i/N; const [x,y] = coast(t); strip += `L${x - off*0.45},${y + off} `; }
+  strip += 'Z';
+  // scrub
+  let s = 11, scrub = '';
+  const r = () => (s = s*16807 % 2147483647) / 2147483647;
+  for(let i=0;i<60;i++){ const x = r()*W, y = H*0.2 + r()*H*0.8; const t = Math.min(1, Math.max(0, (x/W - 0.05)/0.95)); if(y < coast(t)[1] + 18) continue; scrub += `<circle cx="${x}" cy="${y}" r="${6 + r()*8}" fill="var(--land2)"/>`; }
+  // Grayson town, south-west of the strip
+  const gx = W*0.16, gy = H*0.68, gw = Math.max(110, W*0.2), gh = H*0.18;
+  let blocks = '';
+  for(let i=0;i<3;i++) for(let j=0;j<2;j++) blocks += `<rect x="${gx + 8 + i*(gw-16)/3}" y="${gy + 8 + j*(gh-16)/2}" width="${(gw-16)/3 - 8}" height="${(gh-16)/2 - 8}" rx="3" fill="var(--panel)" stroke="var(--muted)"/>`;
+  // buck silhouette in strip
+  const [bx0, by0] = coast(0.62); const bx = bx0 - off*0.25, by = by0 + off*0.5;
+  const k = narrow ? 0.8 : 1;
+  const buck = `<g transform="translate(${bx},${by}) scale(${k})" fill="#4a3220" stroke="#fff" stroke-width="1.5">
+    <ellipse cx="0" cy="0" rx="22" ry="11"/><rect x="-18" y="6" width="4" height="18"/><rect x="-8" y="6" width="4" height="18"/><rect x="8" y="6" width="4" height="18"/><rect x="16" y="6" width="4" height="18"/>
+    <path d="M16,-6 L26,-22 L34,-20 L26,-4Z"/><path d="M28,-22 l-6,-14 m3,7 l-8,-4 m11,11 l6,-14 m-3,7 l8,-5" fill="none" stroke="#4a3220" stroke-width="3" stroke-linecap="round"/></g>`;
+  const [lx, ly] = coast(0.5);
+  svg.innerHTML =
+    `<path d="${land}" fill="var(--land)"/>` + scrub +
+    `<path d="${strip}" fill="var(--sun)" fill-opacity=".28" stroke="var(--sun)" stroke-width="2" stroke-dasharray="6 5"/>` +
+    `<path d="${fw}" fill="none" stroke="var(--hwy)" stroke-width="14" stroke-linecap="round"/>` +
+    `<path d="${fw}" fill="none" stroke="#f3e7d2" stroke-width="2" stroke-dasharray="12 10"/>` +
+    `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="8" fill="var(--town)" stroke="var(--muted)"/>` + blocks +
+    `<path d="M${gx+gw},${gy+gh*0.4} L${coast(0.45)[0] - off*0.45},${coast(0.45)[1] + off}" stroke="var(--hwy)" stroke-width="8" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>` +
+    buck +
+    lab(gx + gw/2, gy + gh + 20, 'Grayson', 'middle') +
+    lab(W - 14, H*0.1, '海', 'end', 18) +
+    (narrow ? lab(W/2, H - 14, '赤い帯＝探す範囲（高速道路と海のあいだ）', 'middle')
+            : lab(lx + 18, ly - 14, '探す範囲：高速道路と海のあいだ')) +
+    lab(coast(0.92)[0] - off*0.45 - 8, coast(0.92)[1] + off + 26, '高速道路', 'end') +
+    `<g transform="translate(26,26)"><circle r="15" fill="var(--panel)" stroke="var(--muted)"/><path d="M0,-10 L5,4 L0,1 L-5,4Z" fill="var(--ink)"/></g>` + lab(46, 31, '北', 'start', 12);
+}
+const ro = new ResizeObserver(draw); ro.observe(svg);
+}
+</script>

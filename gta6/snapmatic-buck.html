@@ -47,8 +47,9 @@ a{color:var(--acc)}
   <div class="cols">
     <div class="card"><h2>見つけ方</h2><ol>
       <li>Bret Vogel の頼み事を進め、雄鹿のヒントのメッセージを受け取る。これが来るまで雄鹿は出現しない。</li>
-      <li>Grayson から北東へ向かい、海沿いを走る高速道路まで出る。</li>
-      <li>高速道路と海のあいだ（地図の赤い帯）を、海に近いほうから探す。マップにアイコンは出ないので目視で探す。</li>
+      <li>バイク改造店（地図の L：Ledford Motorcycle Workshop、Grayson の SR-45 沿い。すぐ南に教会）を出て、北東の海へ向かう。</li>
+      <li>海沿いの高速道路に乗り、鉄の橋を越えて進む（地図の点線）。ゲーム内マップで「Killtelligence Provisions」にマーカーを置くと迷わない。</li>
+      <li>Killtelligence Provisions（地図の K）のすぐ西、高速道路と海のあいだ（赤い帯）を、崖まわりの海に近いほうから探す。沖に Featherstone Islands が見えれば正解の場所。マップにアイコンは出ないので目視で探す。いなければ高速道路側も。</li>
       <li>見つけたらカメラ（双眼鏡）で調べ、表示が「Unique」になっていることを確認。角の枝分かれが20以上ある大きな鹿。</li>
       <li>写真を撮る、または狩る。</li>
     </ol></div>
@@ -103,6 +104,35 @@ function draw(){
     <ellipse cx="0" cy="0" rx="22" ry="11"/><rect x="-18" y="6" width="4" height="18"/><rect x="-8" y="6" width="4" height="18"/><rect x="8" y="6" width="4" height="18"/><rect x="16" y="6" width="4" height="18"/>
     <path d="M16,-6 L26,-22 L34,-20 L26,-4Z"/><path d="M28,-22 l-6,-14 m3,7 l-8,-4 m11,11 l6,-14 m-3,7 l8,-5" fill="none" stroke="#4a3220" stroke-width="3" stroke-linecap="round"/></g>`;
   const [lx, ly] = coast(0.5);
+  function extras(){
+    const fp = t => { const [x,y] = coast(t); return [x - off*0.45, y + off]; };
+    // Ledford workshop (L) and church (C) inside Grayson
+    const Lx = gx + gw*0.78, Ly = gy + gh*0.28, Cx = Lx, Cy = gy + gh*0.78;
+    const [jx, jy] = fp(0.45);
+    // route: Ledford -> freeway -> along freeway to the shop
+    let route = `M${Lx},${Ly} L${jx},${jy} `;
+    for(let i=0;i<=8;i++){ const [x,y] = fp(0.45 + 0.27*i/8); route += `L${x},${y} `; }
+    // Killtelligence Provisions just inland of the freeway, east of the buck
+    const [kx0, ky0] = fp(0.72); const kx = kx0 - 8, ky = ky0 + 34;
+    // steel bridge on the freeway
+    const [bx1, by1] = fp(0.5);
+    // cliffs: short hatch marks along the coast inside the strip
+    let cliffs = '';
+    for(let i=0;i<14;i++){ const [x,y] = coast(0.38 + 0.44*i/13); cliffs += `<path d="M${x},${y} l-7,12" stroke="#7a6a52" stroke-width="2.5"/>`; }
+    // islands offshore
+    const [ix, iy] = coast(narrow ? 0.7 : 0.82);
+    const isl = [[ix + 30, iy - 60, 24, 11], [ix + 70, iy - 40, 14, 7], [ix + 12, iy - 92, 13, 6]]
+      .map(([x,y,rx,ry]) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="var(--land)" stroke="#7a6a52"/>`).join('');
+    const tag = (x, y, t, c) => `<g><circle cx="${x}" cy="${y}" r="11" fill="${c}" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y + 4.5}" text-anchor="middle" font-size="12" style="fill:#fff;stroke:none">${t}</text></g>`;
+    return cliffs + isl +
+      `<path d="${route}" fill="none" stroke="var(--acc)" stroke-width="5" stroke-dasharray="1 9" stroke-linecap="round"/>` +
+      `<rect x="${bx1 - 16}" y="${by1 - 12}" width="32" height="24" fill="none" stroke="#3b4a55" stroke-width="3" transform="rotate(33 ${bx1} ${by1})"/>` +
+      `<rect x="${kx - 14}" y="${ky - 10}" width="28" height="20" rx="3" fill="#6b4f2a" stroke="#fff" stroke-width="2"/>` +
+      tag(Lx, Ly, 'L', 'var(--acc)') + tag(Cx, Cy, '教', '#6b5b95') +
+      lab(kx + 18, ky + 5, narrow ? 'K' : 'Killtelligence', 'start', 13) +
+      lab(bx1 + 20, by1 + 26, narrow ? '橋' : '鉄の橋', 'start', 13) +
+      lab(ix + 30, iy - 112, narrow ? '島' : 'Featherstone Islands', 'middle', 13);
+  }
   svg.innerHTML =
     `<path d="${land}" fill="var(--land)"/>` + scrub +
     `<path d="${strip}" fill="var(--sun)" fill-opacity=".28" stroke="var(--sun)" stroke-width="2" stroke-dasharray="6 5"/>` +
@@ -110,7 +140,7 @@ function draw(){
     `<path d="${fw}" fill="none" stroke="#f3e7d2" stroke-width="2" stroke-dasharray="12 10"/>` +
     `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="8" fill="var(--town)" stroke="var(--muted)"/>` + blocks +
     `<path d="M${gx+gw},${gy+gh*0.4} L${coast(0.45)[0] - off*0.45},${coast(0.45)[1] + off}" stroke="var(--hwy)" stroke-width="8" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>` +
-    buck +
+    buck + extras() +
     lab(gx + gw/2, gy + gh + 20, 'Grayson', 'middle') +
     lab(W - 14, H*0.1, '海', 'end', 18) +
     (narrow ? lab(W/2, H - 14, '赤い帯＝探す範囲（高速道路と海のあいだ）', 'middle')
